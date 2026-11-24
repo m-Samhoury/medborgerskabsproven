@@ -54,6 +54,42 @@
     return D.qById.get(ids[Math.floor(Math.random() * ids.length)]);
   }
 
+  // Rephrased variants (data/bundle-rephrased.js, see REPHRASE_CONTENT_PLAN.md "Contract for the quiz UI").
+  // The valid variants for a question id; [] when there is no data, no entry or nothing usable.
+  function variantsFor(id) {
+    var raw = window.MBP_RAW_REPHRASED;
+    var items = raw && raw.items;
+    var list = items && items[id];
+    if (!Array.isArray(list)) return [];
+    return list.filter(function (v) {
+      if (!v || !v.question_da || !Array.isArray(v.options) || v.options.length < 2) return false;
+      if (!Array.isArray(v.correct) || !v.correct[0]) return false;
+      var keys = v.options.map(function (o) { return o && o.text_da && o.key ? o.key : null; });
+      return keys.indexOf(null) === -1 && keys.indexOf(v.correct[0]) !== -1;
+    });
+  }
+
+  // The question to show in the rephrased quiz: a random variant, keyed to the original for cluster,
+  // topic and explanations. Falls back to a copy of the original (never the original object itself).
+  function asRephrased(q) {
+    var vs = variantsFor(q.id);
+    if (!vs.length) return Object.assign({}, q, { fallback: true });
+    var v = vs[Math.floor(Math.random() * vs.length)];
+    return {
+      id: q.id,
+      vid: v.vid,
+      exam: q.exam,
+      number: q.number,
+      cluster_id: q.cluster_id,
+      question_da: v.question_da,
+      question_en: v.question_en || "",
+      options: v.options.map(function (o) { return { key: o.key, text_da: o.text_da, text_en: o.text_en || "" }; }),
+      correct: [v.correct[0]],
+      rephrased: true,
+      original: q
+    };
+  }
+
   // Exam: 25 distinct clusters, frequent ones twice as likely to be drawn, one random question each.
   function examList(D, frequent) {
     var pool = D.clusters.filter(function (c) { return !frequent || c.frequent; });
@@ -107,6 +143,7 @@
         .sort(function (a, b) { return a.number - b.number; });
     }
     if (cfg.mode === "exam") return examList(D, cfg.frequent);
+    if (cfg.mode === "rephrased") return normalList(D, cfg.topics, cfg.frequent, cfg.length).map(asRephrased);
     return normalList(D, cfg.topics, cfg.frequent, cfg.length);
   }
 
@@ -137,14 +174,17 @@
     var preset = params.get("topics");
     var preChecked = preset ? preset.split(",").filter(function (id) { return allTopicIds.indexOf(id) !== -1; }) : allTopicIds;
 
-    // Mode: exam simulation (default), quiz with answers, or auto-play. ?topics= preselects the quiz.
+    // Mode: exam simulation (default), quiz with answers, rephrased quiz, or auto-play. ?topics= preselects the quiz.
     var examInput = h("input", { type: "radio", name: "mode", value: "exam", class: "sr" });
     var quizInput = h("input", { type: "radio", name: "mode", value: "quiz", class: "sr" });
+    var rephInput = h("input", { type: "radio", name: "mode", value: "rephrased", class: "sr" });
     var autoInput = h("input", { type: "radio", name: "mode", value: "auto", class: "sr" });
     var wantAuto = params.get("mode") === "auto";
-    var wantQuiz = !wantAuto && (!!preset || params.get("mode") === "quiz");
-    examInput.checked = !wantQuiz && !wantAuto;
+    var wantReph = params.get("mode") === "rephrased";
+    var wantQuiz = !wantAuto && !wantReph && (!!preset || params.get("mode") === "quiz");
+    examInput.checked = !wantQuiz && !wantAuto && !wantReph;
     quizInput.checked = wantQuiz;
+    rephInput.checked = wantReph;
     autoInput.checked = wantAuto;
 
     // Topic toggles: a mini stamp per topic. Checked = printed, unchecked = blank.
@@ -212,6 +252,7 @@
     function refresh() {
       var exam = examInput.checked;
       var auto = autoInput.checked;
+      var reph = rephInput.checked;
       quizOpts.hidden = exam;
       qPicker.hidden = !auto;
       aPicker.hidden = !auto;
@@ -226,9 +267,15 @@
         start.className = "btn btn-primary btn-stack";
         start.appendChild(bi("Start prøvesimulering", "Start the exam simulation", "span"));
       } else {
-        n = eligible(D, selectedTopics(), freqBox.checked).length;
+        var elig = eligible(D, selectedTopics(), freqBox.checked);
+        n = elig.length;
         if (n === 0) {
           count.appendChild(bi("0 spørgsmål – vælg mindst ét fakta-ark", "0 questions – choose at least one fact sheet", "span"));
+        } else if (reph) {
+          var m = elig.filter(function (q) { return variantsFor(q.id).length > 0; }).length;
+          count.appendChild(m === 0
+            ? bi(n + " spørgsmål · ingen omformuleringer endnu – originalerne bruges", n + " questions · no rephrasings yet – the originals are used", "span")
+            : bi(n + " spørgsmål tilgængelige · " + m + " omformuleret", n + " questions available · " + m + " rephrased", "span"));
         } else {
           count.appendChild(bi(n + " spørgsmål tilgængelige", n + " questions available", "span"));
         }
@@ -236,6 +283,9 @@
         if (auto) {
           start.className = "btn btn-primary btn-stack";
           start.appendChild(bi("Start auto-gennemgang", "Start auto-play", "span"));
+        } else if (reph) {
+          start.className = "btn btn-primary btn-stack";
+          start.appendChild(bi("Start omformuleret quiz", "Start rephrased quiz", "span"));
         } else {
           start.className = "btn btn-primary";
           start.textContent = "Start quiz";
@@ -258,6 +308,7 @@
     freqBox.addEventListener("change", refresh);
     examInput.addEventListener("change", refresh);
     quizInput.addEventListener("change", refresh);
+    rephInput.addEventListener("change", refresh);
     autoInput.addEventListener("change", refresh);
     lenInputs.forEach(function (i) { i.addEventListener("change", refresh); });
 
@@ -306,6 +357,13 @@
               "Du ser det rigtige svar efter hvert spørgsmål.",
               "You see the right answer after each question.",
               "span")),
+          h("label", { class: "mode-card" }, rephInput,
+            MBP.icon("changed", 28),
+            bi("Omformulerede spørgsmål", "Rephrased questions", "span"),
+            bi(
+              "Samme fakta, nye ord og nye svarmuligheder. Tester om du forstår svaret – ikke om du kan huske ordlyden.",
+              "Same facts, new wording and new choices. Tests whether you understand the answer – not whether you remember the wording.",
+              "span")),
           h("label", { class: "mode-card" }, autoInput,
             MBP.icon("today", 28),
             bi("Auto-gennemgang", "Auto-play", "span"),
@@ -324,10 +382,11 @@
       e.preventDefault();
       var exam = examInput.checked;
       var auto = autoInput.checked;
+      var reph = rephInput.checked;
       var timing = selectedTiming();
       if (auto) MBP.store.setAutoTiming(timing);
       startRun(D, {
-        mode: exam ? "exam" : auto ? "auto" : "normal",
+        mode: exam ? "exam" : auto ? "auto" : reph ? "rephrased" : "normal",
         topics: selectedTopics(),
         length: exam ? EXAM_LENGTH : selectedLength(),
         frequent: freqBox.checked,
@@ -359,11 +418,12 @@
     quizzes.forEach(function (qz) {
       var d = new Date(qz.date);
       var passed = qz.score / qz.total >= 0.8;
-      var when = qz.mode === "exam" ? "Prøve" : "Quiz";
+      var reph = qz.mode === "rephrased";
+      var when = qz.mode === "exam" ? "Prøve" : reph ? "Omform." : "Quiz";
       row.appendChild(h("div", { class: "result-chip" },
         h("span", { class: "score" }, qz.score + "/" + qz.total),
         h("span", { class: passed ? "dot pass" : "dot fail", "aria-hidden": "true" }),
-        h("span", { class: "meta" }, when + ", " + d.getDate() + "." + two(d.getMonth() + 1) + ".")));
+        h("span", { class: "meta", title: reph ? "Omformulerede spørgsmål – Rephrased questions" : null }, when + ", " + d.getDate() + "." + two(d.getMonth() + 1) + ".")));
     });
     section.appendChild(row);
     return section;
@@ -850,7 +910,9 @@
         type: "button",
         class: "btn btn-primary",
         title: "Practise my mistakes",
-        onclick: function () { startRun(D, { mode: "normal", fixedList: shuffle(wrong) }); }
+        onclick: function () {
+          startRun(D, { mode: cfg.mode === "rephrased" ? "rephrased" : "normal", topics: cfg.mode === "rephrased" ? cfg.topics : undefined, fixedList: shuffle(wrong) });
+        }
       }, bi("Øv dine fejl", "Practise my mistakes", "span")));
     }
     if (isExam) {
@@ -867,7 +929,11 @@
         title: "Retry same settings",
         onclick: function () { startRun(D, cfg); }
       }, bi("Prøv igen med samme indstillinger", "Retry same settings", "span")));
-      actions.appendChild(h("a", { class: "btn btn-secondary", href: "quiz.html", title: "New quiz" }, bi("Ny quiz", "New quiz", "span")));
+      actions.appendChild(h("a", {
+        class: "btn btn-secondary",
+        href: cfg.mode === "rephrased" ? "quiz.html?mode=rephrased" : "quiz.html",
+        title: "New quiz"
+      }, bi("Ny quiz", "New quiz", "span")));
     }
     main.appendChild(actions);
 

@@ -795,6 +795,24 @@
     return el;
   }
 
+  // Outdated keys are already switched to the current answer (q.changed), with no note.
+  // Other questions keep their key; where the book words it differently, a note says so. Null when none.
+  function bookWordingNote(q, c) {
+    if (!q.book_note_da || q.changed) return null;
+    return q.book_status === "nobook"
+      ? nobookNote(q.book_note_da, q.book_note_en)
+      : note("changed", "Bogen siger nu", "The book now says", q.book_note_da, q.book_note_en, c.book);
+  }
+
+  // The 2017 Q23 answer-key note. Null for every other question.
+  function keyErrorNote(q) {
+    if (!q.official_correct) return null;
+    return note("keyerror", "Fejl i rettenøglen fra 2017", "Error in the 2017 answer key",
+      "Den officielle rettenøgle fra 2017 siger fejlagtigt B (Skåne, Halland og Blekinge). Det rigtige svar er Slesvig og Holsten – Skåne blev mistet i 1658.",
+      "The official 2017 answer key wrongly says B (Skåne, Halland and Blekinge). The correct answer is Slesvig and Holsten – Skåne was lost in 1658.",
+      KEYERROR_REFS);
+  }
+
   // Explanation panel (§5.1.8). verdict: true, false or null (not answered).
   // next: optional {da, en, onNext} for the "Næste" button.
   function explainPanel(q, verdict, next) {
@@ -811,24 +829,23 @@
       line = h("p", { class: "verdict verdict-none" },
         bi("Ikke besvaret – svaret er: " + correct.text_da, "Not answered – the answer is: " + correct.text_en, "span"));
     }
-    var kids = [
-      line,
-      h("div", { class: "fact" }, withBook(bi(c.fact_da, c.fact_en, "p"), c.book))
-    ];
-    // Outdated keys are already switched to the current answer (q.changed), with no note here.
-    // Other questions keep their key; where the book words it differently, a note says so.
-    if (q.book_note_da && !q.changed) {
-      kids.push(q.book_status === "nobook"
-        ? nobookNote(q.book_note_da, q.book_note_en)
-        : note("changed", "Bogen siger nu", "The book now says", q.book_note_da, q.book_note_en, c.book));
+    var kids = [line];
+    // Rephrased variant (q.original set): the original question and its answer, folded, after answering.
+    // The original's own notes (book wording, 2017 key error) describe that wording, so they go in here.
+    var o = q.original;
+    if (o) {
+      var oc = o.options.find(function (x) { return x.key === o.correct[0]; });
+      kids.push(h("details", { class: "orig-wording" },
+        h("summary", null, bi("Original formulering", "Original wording", "span")),
+        bi("Prøve " + o.exam + ", spm. " + o.number, "Exam " + o.exam + ", q. " + o.number, "p"),
+        biQA(o.question_da, o.question_en, oc.text_da, oc.text_en),
+        bookWordingNote(o, c),
+        keyErrorNote(o)));
     }
+    kids.push(h("div", { class: "fact" }, withBook(bi(c.fact_da, c.fact_en, "p"), c.book)));
+    if (!o) kids.push(bookWordingNote(q, c));
     kids = kids.concat(noteBoxes(c, true));
-    if (q.official_correct) {
-      kids.push(note("keyerror", "Fejl i rettenøglen fra 2017", "Error in the 2017 answer key",
-        "Den officielle rettenøgle fra 2017 siger fejlagtigt B (Skåne, Halland og Blekinge). Det rigtige svar er Slesvig og Holsten – Skåne blev mistet i 1658.",
-        "The official 2017 answer key wrongly says B (Skåne, Halland and Blekinge). The correct answer is Slesvig and Holsten – Skåne was lost in 1658.",
-        KEYERROR_REFS));
-    }
+    if (!o) kids.push(keyErrorNote(q));
     // "Mere fra bogen" for this question's cluster, after every answer (right, wrong or not answered).
     // The book button in the fact above gets no extra excerpts, so nothing is shown twice.
     kids.push(moreBlock(moreFor(q.cluster_id), { feedback: true }));
@@ -941,7 +958,11 @@
     var el = h("article", { class: "qcard" },
       h("div", { class: "qmeta" },
         topic ? topicChip(topic) : null,
-        bi("Prøve " + q.exam + ", spm. " + q.number, "Exam " + q.exam + ", q. " + q.number, "span"),
+        // Rephrased: no exam reference before answering (it could cue the memorised answer); it is in "Original formulering".
+        q.rephrased
+          ? h("span", { class: "pill-reph", title: "Rephrased – same fact, new wording" }, "Omformuleret")
+          : bi("Prøve " + q.exam + ", spm. " + q.number, "Exam " + q.exam + ", q. " + q.number, "span"),
+        q.fallback ? h("span", { class: "pill-reph pill-orig", title: "No rephrasing yet – original wording" }, "Original formulering") : null,
         cluster && cluster.frequent ? h("span", { class: "pill-freq", title: "Frequently asked – asked in 4+ exams" }, MBP.icon("star", 13), "Ofte stillet") : null),
       cluster ? alsoIn(cluster, sheetId, !!review, "study.html") : null,
       h("h2", { class: "qtext" }, q.question_da, h("span", { class: "en", lang: "en" }, q.question_en)),
