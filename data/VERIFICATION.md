@@ -38,3 +38,7 @@ All other 495 answers are consistent with the facts as of the exam date.
 - Tandlæge: "over 21, do you pay part?" = **Ja**, and "under 20, free?" = **Ja**.
 - Sygehuse = **regionerne**, børnehaver/vuggestuer/folkeskole = **kommunerne**.
 - Polarity flips ("Hvem er **ikke** med i rigsfællesskabet?" = Island / Åland) and answer letters that change between exams for the same question. Always teach the answer TEXT, never the letter.
+
+## 2026-11 (added 2026-11-25)
+
+The 25 questions of the November 2026 exam were checked against the exam PDF text and the rendered answer key (`exams/2026-11_medborgerskabsproeve_svar.pdf`). The advisor reviewed the transcription and the keys at checkpoint A and confirmed all 25 answers. Question stems, options and key letters are consistent with the PDF.

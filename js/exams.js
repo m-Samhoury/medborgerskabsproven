@@ -1,4 +1,4 @@
-// Prøver: the 20 original exams with links to the PDFs and answer keys, a practice link and the best score for each.
+// Prøver: the 21 original exams with links to the PDFs and answer keys, a practice link and the best score for each.
 (function () {
   "use strict";
   var MBP = window.MBP;
@@ -26,10 +26,10 @@
   function init(D) {
     var main = document.getElementById("main");
     main.textContent = "";
-    main.appendChild(bi("De 20 rigtige prøver", "The 20 real exams", "h1"));
+    main.appendChild(bi("De 21 rigtige prøver", "The 21 real exams", "h1"));
     main.appendChild(bi(
-      "Alle officielle prøver fra december 2016 til juni 2026, med rettenøgle. Du kan også øve hver prøve her på siden.",
-      "All official exams from December 2016 to June 2026, with answer keys. You can also practise each exam here on the site.",
+      "Alle officielle prøver fra december 2016 til november 2026, med rettenøgle. Du kan også øve hver prøve her på siden.",
+      "All official exams from December 2016 to November 2026, with answer keys. You can also practise each exam here on the site.",
       "p"));
     main.appendChild(bi(
       "Nogle svar i de gamle rettenøgler er ændret siden (fx Dronningen → Kongen). Spørgsmålene her på siden bruger de svar, der gælder i dag.",

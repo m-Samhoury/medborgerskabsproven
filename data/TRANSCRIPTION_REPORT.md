@@ -1,14 +1,14 @@
-# Transcription report: medborgerskabsprøven 2016-12 to 2026-06
+# Transcription report: medborgerskabsprøven 2016-12 to 2026-11
 
-Output: `data/questions.json`, 500 questions (20 exams × 25). Each question has `id`, `exam`, `number`, `section`, `question_da`, `options` (keys A–C, Danish text), `correct`, `image_note`, `answer_source`, `uncertain`, `notes`.
+Output: `data/questions.json`, 525 questions (21 exams × 25). Each question has `id`, `exam`, `number`, `section`, `question_da`, `options` (keys A–C, Danish text), `correct`, `image_note`, `answer_source`, `uncertain`, `notes`.
 
 ## Summary
 
 - Every exam has 25 questions, numbered 1–25 with no gaps or duplicates.
 - Every question has exactly one `correct` letter, and that letter is one of its option keys.
-- 137 questions have 2 options and 363 have 3.
-- All 500 answer keys match an independent parse of the answer-key PDFs (`pdftotext -layout`, one row per question number).
-- 8 answer keys were also checked by eye on the rendered PNG (2016-12, 2017-06, 2017-11, 2018-11, 2022-06, 2024-11, 2025-11, 2026-06). They all match the transcription. The other 12 keys were checked only through the text layer, which is clean row by row.
+- 149 questions have 2 options and 376 have 3.
+- All 525 answer keys match an independent parse of the answer-key PDFs (`pdftotext -layout`, one row per question number).
+- 9 answer keys were also checked by eye on the rendered PNG (2016-12, 2017-06, 2017-11, 2018-11, 2022-06, 2024-11, 2025-11, 2026-06, 2026-11). They all match the transcription. The other 12 keys were checked only through the text layer, which is clean row by row.
 - All question and option texts were checked against the PDF text layer (whitespace-normalised). Mismatches were fixed in the source, for example curly apostrophes in "1990’erne" and "FN’s" (2022-06, 2023-11, 2024-05, 2025-05, 2025-11, 2026-06). One question had a question mark that the PDF does not print (2023-11 Q25); it was removed to match the PDF.
 - Spot checks on the rendered exam pages: one random question page per exam, about 4–5 questions each, compared with the transcription. All matched. For the 8 exams where the random page was the instruction page, a second page was checked (2019-11, 2020-11, 2021-06, 2023-05, 2023-11, 2024-05, 2025-11, 2026-06). All matched.
 - The Danish text was copied as printed, including æ, ø and å. There is no translation.
@@ -37,14 +37,15 @@ Output: `data/questions.json`, 500 questions (20 exams × 25). Each question has
 | 2025-05 | 25 | 7 | 18 | 0 |
 | 2025-11 | 25 | 6 | 19 | 1 (Q2, key not verified) |
 | 2026-06 | 25 | 7 | 18 | 0 |
+| 2026-11 | 25 | 12 | 13 | 0 |
 
-**Sections:** none of the 20 exams has a section heading. Some exams from 2017-06 onwards print the title "Spørgsmål til Medborgerskabsprøven" above the instructions, and 2025-11 and 2026-06 print "Vejledning". Neither is a section over a group of questions, so `section` is `""` everywhere. The example heading "Spørgsmål om aktuelle emner" does not occur in any of the 20 PDFs.
+**Sections:** none of the 21 exams has a section heading. Some exams from 2017-06 onwards print the title "Spørgsmål til Medborgerskabsprøven" above the instructions, and 2025-11 and 2026-06 print "Vejledning". Neither is a section over a group of questions, so `section` is `""` everywhere. The example heading "Spørgsmål om aktuelle emner" does not occur in any of the 21 PDFs.
 
-**Images:** the exam PDFs contain only the Styrelsen logo, placed on page 1 (2025-05, 2025-11, 2026-06 each carry one small image). No question refers to a picture, so `image_note` is `null` for all 500 questions. I did not find any map, flag or photo questions.
+**Images:** the exam PDFs contain only the Styrelsen logo, placed on page 1 (2025-05, 2025-11, 2026-06 each carry one small image). No question refers to a picture, so `image_note` is `null` for all 525 questions. I did not find any map, flag or photo questions.
 
 **Format changes:**
 - 2016-12 to 2025-05: text-layer options are written "A: …", and the answer key is a plain table in the PDF.
-- 2025-11 and 2026-06: the exam text uses ☐/☒ checkbox glyphs. Options keep the same labels, but the glyphs are not part of the option text and are not included in `text_da`. The key is in the same table format as earlier exams.
+- 2025-11, 2026-06 and 2026-11: the exam text uses ☐/☒ checkbox glyphs. Options keep the same labels, but the glyphs are not part of the option text and are not included in `text_da`. The key is in the same table format as earlier exams.
 - Some questions wrap over two lines in the PDF (e.g. 2016-12 Q21, 2018-06 Q9). In `question_da` the line break is replaced by a single space.
 - Options are printed without the trailing period in some exams (e.g. "Ja", "Nej") and with it in others ("Ja."). Each was copied exactly as printed.
 

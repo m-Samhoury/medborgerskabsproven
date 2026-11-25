@@ -96,10 +96,11 @@
   "cluster_ids": [
    "udd-gymnasium-gratis",
    "udd-elektriker",
-   "udd-laege-universitet"
+   "udd-laege-universitet",
+   "udd-stx-3-aar"
   ],
   "fact_group_ids": [],
-  "question_count": 7
+  "question_count": 8
  },
  {
   "id": "dagtilbud",
@@ -153,7 +154,7 @@
   "fact_group_ids": [
    "fg-boernepasning"
   ],
-  "question_count": 6
+  "question_count": 7
  },
  {
   "id": "arbejdsmarked",
@@ -243,21 +244,22 @@
    "arb-tillidsrepraesentant",
    "arb-37-timer",
    "arb-akasse-dagpenge",
+   "arb-gravid",
    "arb-overenskomst",
    "arb-fagforening-pris",
    "arb-ferie",
-   "arb-gravid",
    "arb-samarbejdsudvalg",
    "arb-deltid",
    "arb-akasse-procent",
    "arb-fagforening-fyre",
-   "arb-beskaeftigelse"
+   "arb-beskaeftigelse",
+   "arb-loen-folketinget"
   ],
   "fact_group_ids": [
    "fg-tal",
    "fg-ja-nej"
   ],
-  "question_count": 47
+  "question_count": 49
  },
  {
   "id": "erhvervsliv",
@@ -314,7 +316,7 @@
   "fact_group_ids": [
    "fg-virksomheder"
   ],
-  "question_count": 20
+  "question_count": 21
  },
  {
   "id": "velfaerd",
@@ -385,10 +387,12 @@
    "dem-moms",
    "vel-laege",
    "vel-sundhed-skat",
-   "vel-boligstoette"
+   "vel-bibliotek-online",
+   "vel-boligstoette",
+   "vel-folkepension-67"
   ],
   "fact_group_ids": [],
-  "question_count": 12
+  "question_count": 15
  },
  {
   "id": "familieliv",
@@ -503,12 +507,13 @@
   "cluster_ids": [
    "dem-forening",
    "vel-bibliotek",
-   "kul-grundtvig"
+   "kul-grundtvig",
+   "vel-bibliotek-online"
   ],
   "fact_group_ids": [
    "fg-kendte"
   ],
-  "question_count": 13
+  "question_count": 14
  },
  {
   "id": "sundhed",
@@ -592,7 +597,7 @@
    "fg-gratis",
    "fg-ja-nej"
   ],
-  "question_count": 18
+  "question_count": 19
  },
  {
   "id": "ligestilling",
@@ -732,9 +737,9 @@
    "dem-grundlov-1953",
    "dem-1915",
    "dem-doemmende",
+   "dem-lovgivende",
    "kon-arv",
    "kon-nytaarstale",
-   "dem-lovgivende",
    "kon-rolle",
    "dem-1849-ikke-kvinder",
    "dem-anholdt-24t",
@@ -752,7 +757,7 @@
    "fg-magt",
    "fg-ja-nej"
   ],
-  "question_count": 58
+  "question_count": 60
  },
  {
   "id": "retssamfund",
@@ -858,7 +863,7 @@
    "ver-folkeafstemning-eu"
   ],
   "fact_group_ids": [],
-  "question_count": 16
+  "question_count": 17
  },
  {
   "id": "selvstyre",
@@ -918,8 +923,8 @@
    "dem-kommunerne-boern",
    "dem-kommuner-98",
    "dem-borgmester",
-   "dem-regioner-5",
    "dem-kommunalvalg",
+   "dem-regioner-5",
    "dem-regionerne-sygehuse",
    "geo-region-hovedstaden",
    "udd-folkeskole-flest"
@@ -927,7 +932,7 @@
   "fact_group_ids": [
    "fg-hvem-styrer"
   ],
-  "question_count": 29
+  "question_count": 30
  },
  {
   "id": "valg",
@@ -998,17 +1003,17 @@
    "dem-folketingsvalg",
    "dem-kommuner-98",
    "dem-statsborger-stemme",
+   "dem-kommunalvalg",
    "dem-regioner-5",
    "dem-valgdeltagelse",
-   "dem-kommunalvalg",
    "dem-kvinder-folketing",
    "dem-parti",
    "ver-mep-antal",
    "dem-demonstration",
    "dem-stoerste-parti-2022",
+   "dem-udskriver-valg",
    "ver-ep-stemmeprocent",
    "dem-hemmelig-stemme",
-   "dem-udskriver-valg",
    "ver-ep-valg-5-aar"
   ],
   "fact_group_ids": [
@@ -1016,7 +1021,7 @@
    "fg-valg",
    "fg-ja-nej"
   ],
-  "question_count": 56
+  "question_count": 58
  },
  {
   "id": "rettigheder",
@@ -1069,7 +1074,7 @@
    "ver-vaernepligt-koen"
   ],
   "fact_group_ids": [],
-  "question_count": 15
+  "question_count": 16
  },
  {
   "id": "religion",
@@ -1119,10 +1124,11 @@
    "his-reformation",
    "tra-folkekirke-flertal",
    "tra-begravet",
-   "tra-gift-kirke"
+   "tra-gift-kirke",
+   "tra-folkekirke-luthersk"
   ],
   "fact_group_ids": [],
-  "question_count": 14
+  "question_count": 15
  },
  {
   "id": "omverdenen",
@@ -1164,14 +1170,14 @@
    "ver-fn-1945",
    "ver-mep-antal",
    "ver-ep-stemmeprocent",
+   "ver-ep-valgt-af",
    "ver-fn-medlem",
    "ver-bistand-afrika",
    "ver-ep-valg-5-aar",
-   "ver-ep-valgt-af",
    "ver-eu-handel"
   ],
   "fact_group_ids": [],
-  "question_count": 27
+  "question_count": 29
  },
  {
   "id": "geografi",
@@ -1255,11 +1261,11 @@
    "geo-sydligste",
    "geo-aalborg",
    "geo-grenen",
+   "geo-lillebaeltsbro",
    "geo-odense",
    "geo-areal",
    "geo-indbyggere",
    "geo-indvandrere",
-   "geo-lillebaeltsbro",
    "geo-region-hovedstaden"
   ],
   "fact_group_ids": [
@@ -1267,7 +1273,7 @@
    "fg-tal",
    "fg-byer"
   ],
-  "question_count": 48
+  "question_count": 50
  },
  {
   "id": "historie-foer-1945",
@@ -1330,8 +1336,8 @@
   ],
   "cluster_ids": [
    "his-reformation",
-   "dem-grundlov-1849",
    "his-1864",
+   "dem-grundlov-1849",
    "his-besat-aar",
    "kon-arv",
    "his-besat-krig",
@@ -1349,7 +1355,7 @@
   "fact_group_ids": [
    "fg-aarstal"
   ],
-  "question_count": 46
+  "question_count": 47
  },
  {
   "id": "historie-efter-1945",
@@ -1394,13 +1400,14 @@
    "his-tyrkiet",
    "vel-slaa-boern",
    "ver-nato-1949",
-   "arb-beskaeftigelse",
-   "arb-ligeloen",
    "his-1960erne",
-   "his-aeldste-parti",
-   "his-marshall",
    "his-roedstroemper",
    "his-s-regering-1929-82",
+   "arb-beskaeftigelse",
+   "arb-ligeloen",
+   "his-aeldste-parti",
+   "his-kold-krig-usa",
+   "his-marshall",
    "vel-abort",
    "vel-levetid"
   ],
@@ -1408,7 +1415,7 @@
    "fg-aarstal",
    "fg-tal"
   ],
-  "question_count": 18
+  "question_count": 22
  },
  {
   "id": "kultur",
@@ -1448,20 +1455,21 @@
    "kul-hca-levede",
    "kul-grimme-aelling",
    "kul-druk",
+   "kul-kierkegaard",
    "kul-kroeyer",
    "kul-yahya-hassan",
    "kul-aqua",
    "kul-arne-jacobsen",
    "kul-blixen",
    "kul-holberg",
-   "kul-kierkegaard",
    "kul-bier-vinterberg",
-   "kul-carl-nielsen"
+   "kul-carl-nielsen",
+   "kul-ditlevsen"
   ],
   "fact_group_ids": [
    "fg-kendte"
   ],
-  "question_count": 30
+  "question_count": 32
  },
  {
   "id": "traditioner",
@@ -1563,6 +1571,7 @@
    "ver-fn-1945",
    "ver-nato-medlem",
    "ver-nato-1949",
+   "his-kold-krig-usa",
    "kon-thule",
    "ver-irak",
    "ver-nato-forsvar",
@@ -1572,7 +1581,7 @@
    "fg-aarstal",
    "fg-organisationer"
   ],
-  "question_count": 19
+  "question_count": 20
  },
  {
   "id": "diskrimination",

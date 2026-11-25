@@ -2,7 +2,7 @@
 
 Downloaded from https://danskogproever.dk/borger/medborgerskabsproeve-permanent-ophold/forberedelse-til-medborgerskabsproeven/#accordion-tidligere-medborgerskabsprover (checked against https://www.studieskolen.dk/da/proever/proever-i-dansk/medborgerskabsproeven, which adds no extra exam PDFs and links back to the same page).
 
-Downloaded 2026-11-09. All 20 sessions from 2016-12 to 2026-06 have both an exam and an answer key. No answer key is missing.
+Downloaded 2026-11-09. All 21 sessions from 2016-12 to 2026-11 have both an exam and an answer key. No answer key is missing. The 2026-11 files were downloaded 2026-11-25.
 
 Question counts were filled in by the transcription step (see data/TRANSCRIPTION_REPORT.md): every exam has 25 questions, with 2 or 3 answer options each.
 
@@ -28,6 +28,7 @@ Question counts were filled in by the transcription step (see data/TRANSCRIPTION
 | 2025-05 | 2025-05_medborgerskabsproeve.pdf | 2025-05_medborgerskabsproeve_svar.pdf | https://danskogproever.dk/media/4uansktc/medborgerskabsproeven-2025-05.pdf (key: /media/oannrwhy/medborgerskabsproeven-2025-05-retteark.pdf) | 25 | 7 pages, text layer OK; key 1 page |
 | 2025-11 | 2025-11_medborgerskabsproeve.pdf | 2025-11_medborgerskabsproeve_svar.pdf | https://danskogproever.dk/media/qwglf1ny/medborgerskabsproeven-2025-11.pdf (key: /media/hxuasrsb/medborgerskabsproeven-2025-11-retteark.pdf) | 25 | 7 pages, text layer OK; key 1 page |
 | 2026-06 | 2026-06_medborgerskabsproeve.pdf | 2026-06_medborgerskabsproeve_svar.pdf | https://danskogproever.dk/media/cj4mragi/medborgerskabsproeven-2026-06.pdf (key: /media/yrjciiaz/medborgerskabsproeven-2026-06-retteark.pdf) | 25 | 7 pages, text layer OK; key 1 page |
+| 2026-11 | 2026-11_medborgerskabsproeve.pdf | 2026-11_medborgerskabsproeve_svar.pdf | https://danskogproever.dk/media/pynfqrpr/medborgerskabsproeven-2026-11.pdf (key: /media/mdqmyabs/medborgerskabsproeven-2026-11-retteark.pdf) | 25 | 7 pages, text layer OK; key 1 page |
 
 Answer keys are separate PDFs (retteark), not inside the exam PDF. Every file is a PDF with a text layer, and each one's first pages contain its own year.
 

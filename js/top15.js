@@ -18,8 +18,8 @@
         bi("← Tilbage til I dag", "Back to Today", "span")),
       bi("De 15 mest stillede spørgsmål", "The 15 most-asked questions", "h1"),
       bi(
-        "Spørgsmålene, der er kommet flest gange i de 20 prøver.",
-        "The questions asked most often in the 20 exams.",
+        "Spørgsmålene, der er kommet flest gange i de 21 prøver.",
+        "The questions asked most often in the 21 exams.",
         "p"),
       list(D),
       h("div", { class: "btn-row" },

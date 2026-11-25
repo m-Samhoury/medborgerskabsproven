@@ -2,10 +2,10 @@
  "meta": {
   "model": "claude-opus-5-5 (written in a Claude Code session, reviewed by hand)",
   "prompt_version": 1,
-  "generated": "2026-11-24",
-  "questions_total": 500,
-  "questions_with_variants": 500,
-  "variants_total": 500
+  "generated": "2026-11-25",
+  "questions_total": 525,
+  "questions_with_variants": 525,
+  "variants_total": 525
  },
  "items": {
   "2016-12-q1": [
@@ -9641,8 +9641,8 @@
   "2023-05-q16": [
    {
     "vid": "2023-05-q16~1",
-    "question_da": "Er der kommet flere eller færre landmænd i Danmark siden 1960?",
-    "question_en": "Have there been more or fewer farmers in Denmark since 1960?",
+    "question_da": "Hvordan har antallet af landmænd udviklet sig siden 1960?",
+    "question_en": "How has the number of farmers developed since 1960?",
     "options": [
      {
       "key": "A",
@@ -14179,6 +14179,684 @@
       "text_da": "Solceller.",
       "text_en": "Solar panels",
       "origin": "new_wrong"
+     }
+    ],
+    "correct": [
+     "A"
+    ]
+   }
+  ],
+  "2026-11-q1": [
+   {
+    "vid": "2026-11-q1~1",
+    "question_da": "Hvem har den lovgivende magt i Danmark?",
+    "question_en": "Who holds the legislative power in Denmark?",
+    "options": [
+     {
+      "key": "A",
+      "text_da": "Regeringen og Folketinget.",
+      "text_en": "The government and the Folketing",
+      "origin": "reworded_correct"
+     },
+     {
+      "key": "B",
+      "text_da": "Folketinget og domstolene.",
+      "text_en": "The Folketing and the courts",
+      "origin": "reworded_wrong"
+     }
+    ],
+    "correct": [
+     "A"
+    ]
+   }
+  ],
+  "2026-11-q2": [
+   {
+    "vid": "2026-11-q2~1",
+    "question_da": "Hvilken rettighed står der i den danske grundlov?",
+    "question_en": "Which right is set out in the Danish constitution?",
+    "options": [
+     {
+      "key": "A",
+      "text_da": "Retten til at have et arbejde.",
+      "text_en": "The right to have a job",
+      "origin": "reworded_wrong"
+     },
+     {
+      "key": "B",
+      "text_da": "Retten til at bære våben.",
+      "text_en": "The right to bear arms",
+      "origin": "reworded_wrong"
+     },
+     {
+      "key": "C",
+      "text_da": "Retten til selv at vælge religion.",
+      "text_en": "The right to choose your own religion",
+      "origin": "reworded_correct"
+     }
+    ],
+    "correct": [
+     "C"
+    ]
+   }
+  ],
+  "2026-11-q3": [
+   {
+    "vid": "2026-11-q3~1",
+    "question_da": "Kan statsministeren udskrive et folketingsvalg, selv om der kun er gået to år siden sidste valg?",
+    "question_en": "Can the prime minister call an election even though only two years have passed since the last one?",
+    "options": [
+     {
+      "key": "A",
+      "text_da": "Nej, der skal gå fire år.",
+      "text_en": "No, four years must pass",
+      "origin": "new_wrong"
+     },
+     {
+      "key": "B",
+      "text_da": "Ja, det kan statsministeren godt.",
+      "text_en": "Yes, the prime minister can",
+      "origin": "reworded_correct"
+     }
+    ],
+    "correct": [
+     "B"
+    ]
+   }
+  ],
+  "2026-11-q4": [
+   {
+    "vid": "2026-11-q4~1",
+    "question_da": "Er det lovligt for en arbejdsgiver at afskedige en medarbejder, fordi hun er gravid?",
+    "question_en": "Is it lawful for an employer to dismiss an employee because she is pregnant?",
+    "options": [
+     {
+      "key": "A",
+      "text_da": "Ja, det er lovligt.",
+      "text_en": "Yes, it is lawful",
+      "origin": "new_wrong"
+     },
+     {
+      "key": "B",
+      "text_da": "Nej, det er ikke lovligt.",
+      "text_en": "No, it is not lawful",
+      "origin": "reworded_correct"
+     }
+    ],
+    "correct": [
+     "B"
+    ]
+   }
+  ],
+  "2026-11-q5": [
+   {
+    "vid": "2026-11-q5~1",
+    "question_da": "Er det normalt Folketinget, der fastsætter lønnen for danske lønmodtagere?",
+    "question_en": "Is it normally the Folketing that sets the pay for employees in Denmark?",
+    "options": [
+     {
+      "key": "A",
+      "text_da": "Ja, Folketinget vedtager lønnen.",
+      "text_en": "Yes, the Folketing sets the pay",
+      "origin": "new_wrong"
+     },
+     {
+      "key": "B",
+      "text_da": "Nej, det aftales i overenskomsterne.",
+      "text_en": "No, it is agreed in the collective agreements",
+      "origin": "reworded_correct"
+     }
+    ],
+    "correct": [
+     "B"
+    ]
+   }
+  ],
+  "2026-11-q6": [
+   {
+    "vid": "2026-11-q6~1",
+    "question_da": "Hvordan har antallet af landmænd udviklet sig siden 1960?",
+    "question_en": "How has the number of farmers developed since 1960?",
+    "options": [
+     {
+      "key": "A",
+      "text_da": "Der er kommet flere.",
+      "text_en": "There are more",
+      "origin": "reworded_wrong"
+     },
+     {
+      "key": "B",
+      "text_da": "Der er kommet færre.",
+      "text_en": "There are fewer",
+      "origin": "reworded_correct"
+     }
+    ],
+    "correct": [
+     "B"
+    ]
+   }
+  ],
+  "2026-11-q7": [
+   {
+    "vid": "2026-11-q7~1",
+    "question_da": "Hvilket parti havde flest år i regeringsmagt i perioden 1929-1982?",
+    "question_en": "Which party held government power for the most years in the period 1929-1982?",
+    "options": [
+     {
+      "key": "A",
+      "text_da": "Det Konservative Folkeparti.",
+      "text_en": "The Conservative People's Party",
+      "origin": "reworded_wrong"
+     },
+     {
+      "key": "B",
+      "text_da": "Venstre.",
+      "text_en": "Venstre (the Liberal Party)",
+      "origin": "reworded_wrong"
+     },
+     {
+      "key": "C",
+      "text_da": "Socialdemokratiet.",
+      "text_en": "The Social Democrats",
+      "origin": "reworded_correct"
+     }
+    ],
+    "correct": [
+     "C"
+    ]
+   }
+  ],
+  "2026-11-q8": [
+   {
+    "vid": "2026-11-q8~1",
+    "question_da": "Hvilket af disse partier sidder i regering nu?",
+    "question_en": "Which of these parties is in government now?",
+    "options": [
+     {
+      "key": "A",
+      "text_da": "SF.",
+      "text_en": "SF (the Socialist People's Party)",
+      "origin": "reworded_correct"
+     },
+     {
+      "key": "B",
+      "text_da": "Enhedslisten.",
+      "text_en": "The Red-Green Alliance",
+      "origin": "reworded_wrong"
+     },
+     {
+      "key": "C",
+      "text_da": "Alternativet.",
+      "text_en": "The Alternative",
+      "origin": "reworded_wrong"
+     }
+    ],
+    "correct": [
+     "A"
+    ]
+   }
+  ],
+  "2026-11-q9": [
+   {
+    "vid": "2026-11-q9~1",
+    "question_da": "Betaler børn og unge under 20 år normalt selv for et tandlægebesøg?",
+    "question_en": "Do children and young people under 20 normally pay for a visit to the dentist themselves?",
+    "options": [
+     {
+      "key": "A",
+      "text_da": "Ja, de betaler selv.",
+      "text_en": "Yes, they pay themselves",
+      "origin": "new_wrong"
+     },
+     {
+      "key": "B",
+      "text_da": "Nej, det er normalt gratis.",
+      "text_en": "No, it is normally free",
+      "origin": "reworded_correct"
+     }
+    ],
+    "correct": [
+     "B"
+    ]
+   }
+  ],
+  "2026-11-q10": [
+   {
+    "vid": "2026-11-q10~1",
+    "question_da": "Hvor går de fleste fireårige børn normalt i dagtilbud?",
+    "question_en": "Where do most four-year-old children normally attend day care?",
+    "options": [
+     {
+      "key": "A",
+      "text_da": "I en børnehave.",
+      "text_en": "In a kindergarten",
+      "origin": "reworded_correct"
+     },
+     {
+      "key": "B",
+      "text_da": "I en vuggestue.",
+      "text_en": "In a nursery",
+      "origin": "new_wrong"
+     }
+    ],
+    "correct": [
+     "A"
+    ]
+   }
+  ],
+  "2026-11-q11": [
+   {
+    "vid": "2026-11-q11~1",
+    "question_da": "Hvor lang er den normale gymnasietid for at tage studentereksamen på almen linje (stx)?",
+    "question_en": "How long is the normal upper secondary period to take the general upper secondary exam (stx)?",
+    "options": [
+     {
+      "key": "A",
+      "text_da": "Syv år.",
+      "text_en": "Seven years",
+      "origin": "reworded_wrong"
+     },
+     {
+      "key": "B",
+      "text_da": "Tre år.",
+      "text_en": "Three years",
+      "origin": "reworded_correct"
+     },
+     {
+      "key": "C",
+      "text_da": "Fem år.",
+      "text_en": "Five years",
+      "origin": "reworded_wrong"
+     }
+    ],
+    "correct": [
+     "B"
+    ]
+   }
+  ],
+  "2026-11-q12": [
+   {
+    "vid": "2026-11-q12~1",
+    "question_da": "Koster det noget at låne e-bøger og lydbøger online via kommunens bibliotek?",
+    "question_en": "Does it cost anything to borrow e-books and audiobooks online through the municipal library?",
+    "options": [
+     {
+      "key": "A",
+      "text_da": "Ja, man skal betale for det.",
+      "text_en": "Yes, you have to pay for it",
+      "origin": "new_wrong"
+     },
+     {
+      "key": "B",
+      "text_da": "Nej, det er gratis.",
+      "text_en": "No, it is free",
+      "origin": "reworded_correct"
+     }
+    ],
+    "correct": [
+     "B"
+    ]
+   }
+  ],
+  "2026-11-q13": [
+   {
+    "vid": "2026-11-q13~1",
+    "question_da": "Hvad var Søren Kierkegaard (1813-55) mest kendt som?",
+    "question_en": "What was Søren Kierkegaard (1813-55) best known as?",
+    "options": [
+     {
+      "key": "A",
+      "text_da": "Han var filosof.",
+      "text_en": "He was a philosopher",
+      "origin": "reworded_correct"
+     },
+     {
+      "key": "B",
+      "text_da": "Han var kunstmaler.",
+      "text_en": "He was a painter",
+      "origin": "reworded_wrong"
+     },
+     {
+      "key": "C",
+      "text_da": "Han var fysiker.",
+      "text_en": "He was a physicist",
+      "origin": "reworded_wrong"
+     }
+    ],
+    "correct": [
+     "A"
+    ]
+   }
+  ],
+  "2026-11-q14": [
+   {
+    "vid": "2026-11-q14~1",
+    "question_da": "Hvilken bog har Tove Ditlevsen (1917-76) skrevet?",
+    "question_en": "Which book did Tove Ditlevsen (1917-76) write?",
+    "options": [
+     {
+      "key": "A",
+      "text_da": "Den Afrikanske Farm.",
+      "text_en": "Den Afrikanske Farm",
+      "origin": "reworded_wrong"
+     },
+     {
+      "key": "B",
+      "text_da": "Barndommens Gade.",
+      "text_en": "Barndommens Gade",
+      "origin": "reworded_correct"
+     }
+    ],
+    "correct": [
+     "B"
+    ]
+   }
+  ],
+  "2026-11-q15": [
+   {
+    "vid": "2026-11-q15~1",
+    "question_da": "Stod Danmark på USA's side under Den Kolde Krig (cirka 1945-90)?",
+    "question_en": "Did Denmark stand on the side of the USA during the Cold War (about 1945-90)?",
+    "options": [
+     {
+      "key": "A",
+      "text_da": "Nej, Danmark var neutral.",
+      "text_en": "No, Denmark was neutral",
+      "origin": "new_wrong"
+     },
+     {
+      "key": "B",
+      "text_da": "Ja, Danmark var allieret med USA.",
+      "text_en": "Yes, Denmark was allied with the USA",
+      "origin": "reworded_correct"
+     }
+    ],
+    "correct": [
+     "B"
+    ]
+   }
+  ],
+  "2026-11-q16": [
+   {
+    "vid": "2026-11-q16~1",
+    "question_da": "Vælges medlemmerne af Europa-Parlamentet direkte af befolkningerne i EU-landene?",
+    "question_en": "Are the members of the European Parliament directly elected by the populations of the EU countries?",
+    "options": [
+     {
+      "key": "A",
+      "text_da": "Ja, de vælges direkte af befolkningerne.",
+      "text_en": "Yes, they are directly elected by the populations",
+      "origin": "reworded_correct"
+     },
+     {
+      "key": "B",
+      "text_da": "Nej, de udpeges af EU-Kommissionen.",
+      "text_en": "No, they are appointed by the European Commission",
+      "origin": "new_wrong"
+     }
+    ],
+    "correct": [
+     "A"
+    ]
+   }
+  ],
+  "2026-11-q17": [
+   {
+    "vid": "2026-11-q17~1",
+    "question_da": "Hvilket land er IKKE en del af rigsfællesskabet?",
+    "question_en": "Which country is NOT part of the Danish Realm?",
+    "options": [
+     {
+      "key": "A",
+      "text_da": "Grønland.",
+      "text_en": "Greenland",
+      "origin": "reworded_wrong"
+     },
+     {
+      "key": "B",
+      "text_da": "Island.",
+      "text_en": "Iceland",
+      "origin": "reworded_correct"
+     },
+     {
+      "key": "C",
+      "text_da": "Færøerne.",
+      "text_en": "The Faroe Islands",
+      "origin": "reworded_wrong"
+     }
+    ],
+    "correct": [
+     "B"
+    ]
+   }
+  ],
+  "2026-11-q18": [
+   {
+    "vid": "2026-11-q18~1",
+    "question_da": "Hvor ofte afholdes valg til kommunalbestyrelserne og regionsrådene?",
+    "question_en": "How often are elections held for the municipal councils and regional councils?",
+    "options": [
+     {
+      "key": "A",
+      "text_da": "Hvert femte år.",
+      "text_en": "Every five years",
+      "origin": "reworded_wrong"
+     },
+     {
+      "key": "B",
+      "text_da": "Hvert fjerde år.",
+      "text_en": "Every four years",
+      "origin": "reworded_correct"
+     },
+     {
+      "key": "C",
+      "text_da": "Hvert tredje år.",
+      "text_en": "Every three years",
+      "origin": "reworded_wrong"
+     }
+    ],
+    "correct": [
+     "B"
+    ]
+   }
+  ],
+  "2026-11-q19": [
+   {
+    "vid": "2026-11-q19~1",
+    "question_da": "Rødstrømpebevægelsen var en del af hvilken bevægelse?",
+    "question_en": "The Red Stockings movement was part of which movement?",
+    "options": [
+     {
+      "key": "A",
+      "text_da": "Arbejderbevægelsen i 1930'erne.",
+      "text_en": "The labour movement in the 1930s",
+      "origin": "new_wrong"
+     },
+     {
+      "key": "B",
+      "text_da": "Miljøbevægelsen i 1990'erne.",
+      "text_en": "The environmental movement in the 1990s",
+      "origin": "new_wrong"
+     },
+     {
+      "key": "C",
+      "text_da": "Kvindebevægelsen i 1970'erne.",
+      "text_en": "The women's movement in the 1970s",
+      "origin": "reworded_correct"
+     }
+    ],
+    "correct": [
+     "C"
+    ]
+   }
+  ],
+  "2026-11-q20": [
+   {
+    "vid": "2026-11-q20~1",
+    "question_da": "Hvornår kan man tidligst få udbetalt folkepension?",
+    "question_en": "From what age can you receive the state pension (folkepension) at the earliest?",
+    "options": [
+     {
+      "key": "A",
+      "text_da": "Fra 63 år.",
+      "text_en": "From age 63",
+      "origin": "new_wrong"
+     },
+     {
+      "key": "B",
+      "text_da": "Fra 59 år.",
+      "text_en": "From age 59",
+      "origin": "new_wrong"
+     },
+     {
+      "key": "C",
+      "text_da": "Fra 67 år.",
+      "text_en": "From age 67",
+      "origin": "reworded_correct"
+     }
+    ],
+    "correct": [
+     "C"
+    ]
+   }
+  ],
+  "2026-11-q21": [
+   {
+    "vid": "2026-11-q21~1",
+    "question_da": "Hører folkekirken under den katolske kirke?",
+    "question_en": "Does the folkekirke (the Church of Denmark) belong to the Catholic Church?",
+    "options": [
+     {
+      "key": "A",
+      "text_da": "Ja, den er en del af den katolske kirke.",
+      "text_en": "Yes, it is part of the Catholic Church",
+      "origin": "new_wrong"
+     },
+     {
+      "key": "B",
+      "text_da": "Nej, den er protestantisk.",
+      "text_en": "No, it is Protestant",
+      "origin": "reworded_correct"
+     }
+    ],
+    "correct": [
+     "B"
+    ]
+   }
+  ],
+  "2026-11-q22": [
+   {
+    "vid": "2026-11-q22~1",
+    "question_da": "Hvad var særligt for Danmark i 1960'erne?",
+    "question_en": "What was special about Denmark in the 1960s?",
+    "options": [
+     {
+      "key": "A",
+      "text_da": "Danmark deltog i Første Verdenskrig.",
+      "text_en": "Denmark took part in the First World War",
+      "origin": "new_wrong"
+     },
+     {
+      "key": "B",
+      "text_da": "Danmark blev besat af tyske tropper.",
+      "text_en": "Denmark was occupied by German troops",
+      "origin": "reworded_wrong"
+     },
+     {
+      "key": "C",
+      "text_da": "Høj økonomisk vækst.",
+      "text_en": "High economic growth",
+      "origin": "reworded_correct"
+     }
+    ],
+    "correct": [
+     "C"
+    ]
+   }
+  ],
+  "2026-11-q23": [
+   {
+    "vid": "2026-11-q23~1",
+    "question_da": "Hvor stor er momssatsen normalt på varer, der købes i butikkerne?",
+    "question_en": "What is the normal VAT (moms) rate on goods bought in shops?",
+    "options": [
+     {
+      "key": "A",
+      "text_da": "5 procent.",
+      "text_en": "5 per cent",
+      "origin": "reworded_wrong"
+     },
+     {
+      "key": "B",
+      "text_da": "25 procent.",
+      "text_en": "25 per cent",
+      "origin": "reworded_correct"
+     },
+     {
+      "key": "C",
+      "text_da": "15 procent.",
+      "text_en": "15 per cent",
+      "origin": "reworded_wrong"
+     }
+    ],
+    "correct": [
+     "B"
+    ]
+   }
+  ],
+  "2026-11-q24": [
+   {
+    "vid": "2026-11-q24~1",
+    "question_da": "Hvilket område gik tabt for Danmark i 1864?",
+    "question_en": "Which area was lost by Denmark in 1864?",
+    "options": [
+     {
+      "key": "A",
+      "text_da": "Norge.",
+      "text_en": "Norway",
+      "origin": "reworded_wrong"
+     },
+     {
+      "key": "B",
+      "text_da": "Slesvig.",
+      "text_en": "Schleswig",
+      "origin": "reworded_correct"
+     },
+     {
+      "key": "C",
+      "text_da": "Skåne.",
+      "text_en": "Scania (Skåne)",
+      "origin": "reworded_wrong"
+     }
+    ],
+    "correct": [
+     "B"
+    ]
+   }
+  ],
+  "2026-11-q25": [
+   {
+    "vid": "2026-11-q25~1",
+    "question_da": "Hvilke to landsdele har Lillebæltsbroerne forbindelse mellem?",
+    "question_en": "Which two parts of the country do the Little Belt bridges connect?",
+    "options": [
+     {
+      "key": "A",
+      "text_da": "Fyn og Jylland.",
+      "text_en": "Funen and Jutland",
+      "origin": "reworded_correct"
+     },
+     {
+      "key": "B",
+      "text_da": "Fyn og Sjælland.",
+      "text_en": "Funen and Zealand",
+      "origin": "reworded_wrong"
+     },
+     {
+      "key": "C",
+      "text_da": "Fyn og Langeland.",
+      "text_en": "Funen and Langeland",
+      "origin": "reworded_wrong"
      }
     ],
     "correct": [

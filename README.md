@@ -4,7 +4,7 @@
 
 **Mærket** ("the stamp") is a study site for the Danish citizenship test (medborgerskabsprøven). Each topic is a stamp in a stamp album, and your progress is the stamps you collect.
 
-The content is built from all 20 official exams, December 2016 to June 2026. All text is Danish, with an English line under it.
+The content is built from all 21 official exams, December 2016 to November 2026. All text is Danish, with an English line under it.
 
 ## Sections
 
@@ -14,7 +14,7 @@ The nav has five sections, in this order:
 - **Læs / Read** – the facts topic by topic, most-asked first (⭐ = asked in 4+ exams), with overview tables of easily confused facts.
 - **Øv / Practise** – short explanation cards, then practice with spaced repetition (Leitner boxes).
 - **Test** – a quiz by topic, "most-asked only", or a real 25-question exam simulation (pass at 20/25). Your latest results are shown at the bottom of the page.
-- **Prøver / Past exams** – the 20 original exams and their answer keys as PDFs, with your best score for each.
+- **Prøver / Past exams** – the 21 original exams and their answer keys as PDFs, with your best score for each.
 
 ## Display options
 
@@ -40,10 +40,10 @@ Progress is per browser and per device unless sync is on. Clearing site data rem
 
 ## Data
 
-- **Exams**: 20 official exams, 2016-12 to 2026-06, with an answer key for each. The PDFs are in `exams/`. Sources and notes are in `exams/INDEX.md`.
-- **500 questions** in `data/questions.json`
-- **168 clusters** (groups of questions about the same fact) in `data/clusters.json`
-- **10 topics** in `data/topics.json`
+- **Exams**: 21 official exams, 2016-12 to 2026-11, with an answer key for each. The PDFs are in `exams/`. Sources and notes are in `exams/INDEX.md`.
+- **525 questions** in `data/questions.json`
+- **175 clusters** (groups of questions about the same fact) in `data/clusters.json`
+- **26 topics** (fact sheets) in `data/topics.json`
 - **15 fact groups** (the overview tables) in `data/fact_groups.json`
 - Checks and corrections: `data/VERIFICATION.md` and `data/TRANSCRIPTION_REPORT.md`
 
@@ -95,7 +95,7 @@ js/learn.js       Page script: Øv
 js/quiz.js        Page script: Test
 js/exams.js       Page script: Prøver
 data/             Question, cluster, topic and fact-group data, plus the generated bundle-core.js and bundle-book.js
-exams/            The 20 official exam PDFs and answer keys, with INDEX.md
+exams/            The 21 official exam PDFs and answer keys, with INDEX.md
 tools/build_data.py  Builds data/bundle-core.js and data/bundle-book.js from data/*.json
 PLAN.md           Original build plan
 ```

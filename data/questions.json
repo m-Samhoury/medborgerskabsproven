@@ -16399,5 +16399,770 @@
   "notes": "",
   "question_en": "What does the Danish company LEGO make?",
   "cluster_id": "arb-lego"
+ },
+ {
+  "id": "2026-11-q1",
+  "exam": "2026-11",
+  "number": 1,
+  "section": "",
+  "question_da": "Hvem laver lovene i Danmark?",
+  "options": [
+   {
+    "key": "A",
+    "text_da": "Folketinget og domstolene",
+    "text_en": "The Folketing (parliament) and the courts"
+   },
+   {
+    "key": "B",
+    "text_da": "Regeringen og Folketinget",
+    "text_en": "The government and the Folketing (parliament)"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "image_note": null,
+  "answer_source": "image",
+  "uncertain": false,
+  "notes": "",
+  "question_en": "Who makes the laws in Denmark?",
+  "cluster_id": "dem-lovgivende"
+ },
+ {
+  "id": "2026-11-q2",
+  "exam": "2026-11",
+  "number": 2,
+  "section": "",
+  "question_da": "Hvad er beskyttet i grundloven?",
+  "options": [
+   {
+    "key": "A",
+    "text_da": "Retten til at bære våben",
+    "text_en": "The right to bear arms"
+   },
+   {
+    "key": "B",
+    "text_da": "Retten til at have et arbejde",
+    "text_en": "The right to have a job"
+   },
+   {
+    "key": "C",
+    "text_da": "Retten til selv at vælge religion",
+    "text_en": "The right to choose your own religion"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "image_note": null,
+  "answer_source": "image",
+  "uncertain": false,
+  "notes": "",
+  "question_en": "What is protected in the Constitution?",
+  "cluster_id": "dem-rettigheder"
+ },
+ {
+  "id": "2026-11-q3",
+  "exam": "2026-11",
+  "number": 3,
+  "section": "",
+  "question_da": "Må statsministeren udskrive folketingsvalg, selvom der kun er gået to år siden det sidste valg ?",
+  "options": [
+   {
+    "key": "A",
+    "text_da": "Ja",
+    "text_en": "Yes"
+   },
+   {
+    "key": "B",
+    "text_da": "Nej",
+    "text_en": "No"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "image_note": null,
+  "answer_source": "image",
+  "uncertain": false,
+  "notes": "",
+  "question_en": "May the prime minister call a general election even though only two years have passed since the last election?",
+  "cluster_id": "dem-udskriver-valg"
+ },
+ {
+  "id": "2026-11-q4",
+  "exam": "2026-11",
+  "number": 4,
+  "section": "",
+  "question_da": "Må en arbejdsgiver fyre en kvinde, fordi hun er gravid?",
+  "options": [
+   {
+    "key": "A",
+    "text_da": "Ja",
+    "text_en": "Yes"
+   },
+   {
+    "key": "B",
+    "text_da": "Nej",
+    "text_en": "No"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "image_note": null,
+  "answer_source": "image",
+  "uncertain": false,
+  "notes": "",
+  "question_en": "May an employer dismiss a woman because she is pregnant?",
+  "cluster_id": "arb-gravid"
+ },
+ {
+  "id": "2026-11-q5",
+  "exam": "2026-11",
+  "number": 5,
+  "section": "",
+  "question_da": "Bestemmer Folketinget normalt, hvad man får i løn i Danmark?",
+  "options": [
+   {
+    "key": "A",
+    "text_da": "Ja",
+    "text_en": "Yes"
+   },
+   {
+    "key": "B",
+    "text_da": "Nej",
+    "text_en": "No"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "image_note": null,
+  "answer_source": "image",
+  "uncertain": false,
+  "notes": "",
+  "question_en": "Does the Folketing (parliament) normally decide what you are paid in Denmark?",
+  "cluster_id": "arb-loen-folketinget"
+ },
+ {
+  "id": "2026-11-q6",
+  "exam": "2026-11",
+  "number": 6,
+  "section": "",
+  "question_da": "Er der kommet flere eller færre landmænd i Danmark siden 1960?",
+  "options": [
+   {
+    "key": "A",
+    "text_da": "Der er kommet færre",
+    "text_en": "There are fewer"
+   },
+   {
+    "key": "B",
+    "text_da": "Der er kommet flere",
+    "text_en": "There are more"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "image_note": null,
+  "answer_source": "image",
+  "uncertain": false,
+  "notes": "",
+  "question_en": "Are there more or fewer farmers in Denmark now than in 1960?",
+  "cluster_id": "arb-landmaend"
+ },
+ {
+  "id": "2026-11-q7",
+  "exam": "2026-11",
+  "number": 7,
+  "section": "",
+  "question_da": "Hvilket parti var i regering flest år mellem 1929 og 1982?",
+  "options": [
+   {
+    "key": "A",
+    "text_da": "Det Konservative Folkeparti",
+    "text_en": "The Conservative People's Party"
+   },
+   {
+    "key": "B",
+    "text_da": "Venstre",
+    "text_en": "Venstre (the Liberal Party)"
+   },
+   {
+    "key": "C",
+    "text_da": "Socialdemokratiet",
+    "text_en": "The Social Democrats"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "image_note": null,
+  "answer_source": "image",
+  "uncertain": false,
+  "notes": "",
+  "question_en": "Which party was in government for the most years between 1929 and 1982?",
+  "cluster_id": "his-s-regering-1929-82"
+ },
+ {
+  "id": "2026-11-q8",
+  "exam": "2026-11",
+  "number": 8,
+  "section": "",
+  "question_da": "Hvilket parti er en del af Danmarks nuværende regering?",
+  "options": [
+   {
+    "key": "A",
+    "text_da": "Alternativet",
+    "text_en": "Alternativet (the Alternative)"
+   },
+   {
+    "key": "B",
+    "text_da": "Enhedslisten",
+    "text_en": "Enhedslisten (the Red-Green Alliance)"
+   },
+   {
+    "key": "C",
+    "text_da": "SF",
+    "text_en": "SF (the Socialist People's Party)"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "image_note": null,
+  "answer_source": "image",
+  "uncertain": false,
+  "notes": "",
+  "question_en": "Which party is part of Denmark's current government?",
+  "cluster_id": "dem-regering"
+ },
+ {
+  "id": "2026-11-q9",
+  "exam": "2026-11",
+  "number": 9,
+  "section": "",
+  "question_da": "Er det normalt gratis at gå til tandlægen, når man er under 20 år?",
+  "options": [
+   {
+    "key": "A",
+    "text_da": "Ja",
+    "text_en": "Yes"
+   },
+   {
+    "key": "B",
+    "text_da": "Nej",
+    "text_en": "No"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "image_note": null,
+  "answer_source": "image",
+  "uncertain": false,
+  "notes": "",
+  "question_en": "Is it normally free to go to the dentist when you are under 20?",
+  "cluster_id": "vel-tandlaege"
+ },
+ {
+  "id": "2026-11-q10",
+  "exam": "2026-11",
+  "number": 10,
+  "section": "",
+  "question_da": "Hvilken type institution går børn normalt i, når de er fire år?",
+  "options": [
+   {
+    "key": "A",
+    "text_da": "Vuggestue",
+    "text_en": "Nursery (vuggestue)"
+   },
+   {
+    "key": "B",
+    "text_da": "Børnehave",
+    "text_en": "Kindergarten (børnehave)"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "image_note": null,
+  "answer_source": "image",
+  "uncertain": false,
+  "notes": "",
+  "question_en": "What type of institution do children normally attend when they are four years old?",
+  "cluster_id": "udd-boernehave-vuggestue"
+ },
+ {
+  "id": "2026-11-q11",
+  "exam": "2026-11",
+  "number": 11,
+  "section": "",
+  "question_da": "Hvor mange år går elever normalt i gymnasiet for at tage en almen studentereksamen (stx)?",
+  "options": [
+   {
+    "key": "A",
+    "text_da": "Tre år",
+    "text_en": "Three years"
+   },
+   {
+    "key": "B",
+    "text_da": "Fem år",
+    "text_en": "Five years"
+   },
+   {
+    "key": "C",
+    "text_da": "Syv år",
+    "text_en": "Seven years"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "image_note": null,
+  "answer_source": "image",
+  "uncertain": false,
+  "notes": "",
+  "question_en": "How many years do pupils normally spend at upper secondary school (gymnasium) to take the general upper secondary exam (stx)?",
+  "cluster_id": "udd-stx-3-aar"
+ },
+ {
+  "id": "2026-11-q12",
+  "exam": "2026-11",
+  "number": 12,
+  "section": "",
+  "question_da": "Skal man betale for at låne e-bøger og lydbøger online på de kommunale biblioteker?",
+  "options": [
+   {
+    "key": "A",
+    "text_da": "Ja",
+    "text_en": "Yes"
+   },
+   {
+    "key": "B",
+    "text_da": "Nej",
+    "text_en": "No"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "image_note": null,
+  "answer_source": "image",
+  "uncertain": false,
+  "notes": "",
+  "question_en": "Do you have to pay to borrow e-books and audiobooks online from the municipal libraries?",
+  "cluster_id": "vel-bibliotek-online"
+ },
+ {
+  "id": "2026-11-q13",
+  "exam": "2026-11",
+  "number": 13,
+  "section": "",
+  "question_da": "Hvad er Søren Kierkegaard (1813-55) særligt kendt for?",
+  "options": [
+   {
+    "key": "A",
+    "text_da": "Han var kunstmaler",
+    "text_en": "He was a painter"
+   },
+   {
+    "key": "B",
+    "text_da": "Han var fysiker",
+    "text_en": "He was a physicist"
+   },
+   {
+    "key": "C",
+    "text_da": "Han var filosof",
+    "text_en": "He was a philosopher"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "image_note": null,
+  "answer_source": "image",
+  "uncertain": false,
+  "notes": "",
+  "question_en": "What is Søren Kierkegaard (1813-55) especially known for?",
+  "cluster_id": "kul-kierkegaard"
+ },
+ {
+  "id": "2026-11-q14",
+  "exam": "2026-11",
+  "number": 14,
+  "section": "",
+  "question_da": "Hvilken roman er skrevet af Tove Ditlevsen (1917-76)?",
+  "options": [
+   {
+    "key": "A",
+    "text_da": "Barndommens Gade",
+    "text_en": "Barndommens Gade (The Street of Childhood)"
+   },
+   {
+    "key": "B",
+    "text_da": "Den Afrikanske Farm",
+    "text_en": "Den Afrikanske Farm (Out of Africa)"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "image_note": null,
+  "answer_source": "image",
+  "uncertain": false,
+  "notes": "",
+  "question_en": "Which novel was written by Tove Ditlevsen (1917-76)?",
+  "cluster_id": "kul-ditlevsen"
+ },
+ {
+  "id": "2026-11-q15",
+  "exam": "2026-11",
+  "number": 15,
+  "section": "",
+  "question_da": "Var Danmark allieret med USA under Den Kolde Krig (cirka 1945-90)?",
+  "options": [
+   {
+    "key": "A",
+    "text_da": "Ja",
+    "text_en": "Yes"
+   },
+   {
+    "key": "B",
+    "text_da": "Nej",
+    "text_en": "No"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "image_note": null,
+  "answer_source": "image",
+  "uncertain": false,
+  "notes": "",
+  "question_en": "Was Denmark allied with the USA during the Cold War (about 1945-90)?",
+  "cluster_id": "his-kold-krig-usa"
+ },
+ {
+  "id": "2026-11-q16",
+  "exam": "2026-11",
+  "number": 16,
+  "section": "",
+  "question_da": "Er Europa-Parlamentets medlemmer direkte valgt af befolkningerne i EU’s medlemslande?",
+  "options": [
+   {
+    "key": "A",
+    "text_da": "Ja",
+    "text_en": "Yes"
+   },
+   {
+    "key": "B",
+    "text_da": "Nej",
+    "text_en": "No"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "image_note": null,
+  "answer_source": "image",
+  "uncertain": false,
+  "notes": "",
+  "question_en": "Are the members of the European Parliament directly elected by the populations of the EU's member countries?",
+  "cluster_id": "ver-ep-valgt-af"
+ },
+ {
+  "id": "2026-11-q17",
+  "exam": "2026-11",
+  "number": 17,
+  "section": "",
+  "question_da": "Hvem er ikke med i det danske rigsfællesskab?",
+  "options": [
+   {
+    "key": "A",
+    "text_da": "Grønland",
+    "text_en": "Greenland"
+   },
+   {
+    "key": "B",
+    "text_da": "Færøerne",
+    "text_en": "The Faroe Islands"
+   },
+   {
+    "key": "C",
+    "text_da": "Island",
+    "text_en": "Iceland"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "image_note": null,
+  "answer_source": "image",
+  "uncertain": false,
+  "notes": "",
+  "question_en": "Who is not part of the Danish Realm (rigsfællesskabet)?",
+  "cluster_id": "kon-rigsfaellesskab"
+ },
+ {
+  "id": "2026-11-q18",
+  "exam": "2026-11",
+  "number": 18,
+  "section": "",
+  "question_da": "Hvor tit er der valg til kommunalbestyrelser og regionsråd?",
+  "options": [
+   {
+    "key": "A",
+    "text_da": "Hvert tredje år",
+    "text_en": "Every three years"
+   },
+   {
+    "key": "B",
+    "text_da": "Hvert fjerde år",
+    "text_en": "Every four years"
+   },
+   {
+    "key": "C",
+    "text_da": "Hvert femte år",
+    "text_en": "Every five years"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "image_note": null,
+  "answer_source": "image",
+  "uncertain": false,
+  "notes": "",
+  "question_en": "How often are elections held for municipal councils and regional councils?",
+  "cluster_id": "dem-kommunalvalg"
+ },
+ {
+  "id": "2026-11-q19",
+  "exam": "2026-11",
+  "number": 19,
+  "section": "",
+  "question_da": "Hvad var rødstrømpe-bevægelsen en del af?",
+  "options": [
+   {
+    "key": "A",
+    "text_da": "Arbejderbevægelsen i 1930’erne",
+    "text_en": "The labour movement in the 1930s"
+   },
+   {
+    "key": "B",
+    "text_da": "Kvindebevægelsen i 1970’erne",
+    "text_en": "The women's movement in the 1970s"
+   },
+   {
+    "key": "C",
+    "text_da": "Miljøbevægelsen i 1990’erne",
+    "text_en": "The environmental movement in the 1990s"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "image_note": null,
+  "answer_source": "image",
+  "uncertain": false,
+  "notes": "",
+  "question_en": "What was the Red Stockings movement (rødstrømpebevægelsen) part of?",
+  "cluster_id": "his-roedstroemper"
+ },
+ {
+  "id": "2026-11-q20",
+  "exam": "2026-11",
+  "number": 20,
+  "section": "",
+  "question_da": "Hvor gammel skal man mindst være for at få folkepension?",
+  "options": [
+   {
+    "key": "A",
+    "text_da": "59 år",
+    "text_en": "59 years"
+   },
+   {
+    "key": "B",
+    "text_da": "63 år",
+    "text_en": "63 years"
+   },
+   {
+    "key": "C",
+    "text_da": "67 år",
+    "text_en": "67 years"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "image_note": null,
+  "answer_source": "image",
+  "uncertain": false,
+  "notes": "",
+  "question_en": "What is the minimum age for receiving the state pension (folkepension)?",
+  "cluster_id": "vel-folkepension-67"
+ },
+ {
+  "id": "2026-11-q21",
+  "exam": "2026-11",
+  "number": 21,
+  "section": "",
+  "question_da": "Er folkekirken en del af den katolske kirke?",
+  "options": [
+   {
+    "key": "A",
+    "text_da": "Ja",
+    "text_en": "Yes"
+   },
+   {
+    "key": "B",
+    "text_da": "Nej",
+    "text_en": "No"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "image_note": null,
+  "answer_source": "image",
+  "uncertain": false,
+  "notes": "",
+  "question_en": "Is the folkekirke (the Church of Denmark) part of the Catholic Church?",
+  "cluster_id": "tra-folkekirke-luthersk"
+ },
+ {
+  "id": "2026-11-q22",
+  "exam": "2026-11",
+  "number": 22,
+  "section": "",
+  "question_da": "Hvad kendetegnede blandt andet 1960’erne?",
+  "options": [
+   {
+    "key": "A",
+    "text_da": "Danmark havde høj økonomisk vækst",
+    "text_en": "Denmark had high economic growth"
+   },
+   {
+    "key": "B",
+    "text_da": "Danmark opgav sine kolonier i Afrika og Caribien",
+    "text_en": "Denmark gave up its colonies in Africa and the Caribbean"
+   },
+   {
+    "key": "C",
+    "text_da": "Danmark blev besat af tyske tropper",
+    "text_en": "Denmark was occupied by German troops"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "image_note": null,
+  "answer_source": "image",
+  "uncertain": false,
+  "notes": "",
+  "question_en": "What characterised the 1960s, among other things?",
+  "cluster_id": "his-1960erne"
+ },
+ {
+  "id": "2026-11-q23",
+  "exam": "2026-11",
+  "number": 23,
+  "section": "",
+  "question_da": "Hvor meget betaler man normalt i moms af de varer, man køber i butikkerne?",
+  "options": [
+   {
+    "key": "A",
+    "text_da": "5 procent",
+    "text_en": "5 per cent"
+   },
+   {
+    "key": "B",
+    "text_da": "15 procent",
+    "text_en": "15 per cent"
+   },
+   {
+    "key": "C",
+    "text_da": "25 procent",
+    "text_en": "25 per cent"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "image_note": null,
+  "answer_source": "image",
+  "uncertain": false,
+  "notes": "",
+  "question_en": "How much VAT (moms) do you normally pay on the goods you buy in shops?",
+  "cluster_id": "dem-moms"
+ },
+ {
+  "id": "2026-11-q24",
+  "exam": "2026-11",
+  "number": 24,
+  "section": "",
+  "question_da": "Hvilket område mistede Danmark i 1864?",
+  "options": [
+   {
+    "key": "A",
+    "text_da": "Norge",
+    "text_en": "Norway"
+   },
+   {
+    "key": "B",
+    "text_da": "Skåne",
+    "text_en": "Skåne (Scania)"
+   },
+   {
+    "key": "C",
+    "text_da": "Slesvig",
+    "text_en": "Schleswig (Slesvig)"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "image_note": null,
+  "answer_source": "image",
+  "uncertain": false,
+  "notes": "",
+  "question_en": "Which area did Denmark lose in 1864?",
+  "cluster_id": "his-1864"
+ },
+ {
+  "id": "2026-11-q25",
+  "exam": "2026-11",
+  "number": 25,
+  "section": "",
+  "question_da": "Hvilke landsdele forbinder Lillebæltsbroerne?",
+  "options": [
+   {
+    "key": "A",
+    "text_da": "Fyn og Jylland",
+    "text_en": "Funen and Jutland"
+   },
+   {
+    "key": "B",
+    "text_da": "Fyn og Langeland",
+    "text_en": "Funen and Langeland"
+   },
+   {
+    "key": "C",
+    "text_da": "Fyn og Sjælland",
+    "text_en": "Funen and Zealand"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "image_note": null,
+  "answer_source": "image",
+  "uncertain": false,
+  "notes": "",
+  "question_en": "Which parts of the country do the Little Belt bridges (Lillebæltsbroerne) connect?",
+  "cluster_id": "geo-lillebaeltsbro"
  }
 ]

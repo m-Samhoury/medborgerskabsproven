@@ -100,9 +100,10 @@
    "2022-06-q8",
    "2022-11-q19",
    "2024-05-q3",
-   "2024-11-q2"
+   "2024-11-q2",
+   "2026-11-q2"
   ],
-  "times_asked": 9,
+  "times_asked": 10,
   "exams": [
    "2018-06",
    "2018-11",
@@ -112,9 +113,10 @@
    "2022-06",
    "2022-11",
    "2024-05",
-   "2024-11"
+   "2024-11",
+   "2026-11"
   ],
-  "last_asked": "2024-11",
+  "last_asked": "2026-11",
   "frequent": true,
   "canonical_question_da": "Hvilken rettighed er sikret i den danske grundlov?",
   "canonical_question_en": "Which right is guaranteed in the Danish Constitution?",
@@ -176,6 +178,15 @@
     "answer_en": "The right to say what you think",
     "question_ids": [
      "2022-11-q19"
+    ]
+   },
+   {
+    "question_da": "Hvad er beskyttet i grundloven?",
+    "question_en": "What is protected in the Constitution?",
+    "answer_da": "Retten til selv at vælge religion",
+    "answer_en": "The right to choose your own religion",
+    "question_ids": [
+     "2026-11-q2"
     ]
    }
   ],
@@ -323,9 +334,10 @@
    "2022-06-q21",
    "2023-11-q20",
    "2024-05-q1",
-   "2025-11-q9"
+   "2025-11-q9",
+   "2026-11-q17"
   ],
-  "times_asked": 8,
+  "times_asked": 9,
   "exams": [
    "2017-11",
    "2019-06",
@@ -334,9 +346,10 @@
    "2022-06",
    "2023-11",
    "2024-05",
-   "2025-11"
+   "2025-11",
+   "2026-11"
   ],
-  "last_asked": "2025-11",
+  "last_asked": "2026-11",
   "frequent": true,
   "canonical_question_da": "Hvilke lande er med i rigsfællesskabet?",
   "canonical_question_en": "Which countries are part of the Danish Realm?",
@@ -386,7 +399,8 @@
     "answer_en": "Iceland",
     "question_ids": [
      "2022-06-q21",
-     "2024-05-q1"
+     "2024-05-q1",
+     "2026-11-q17"
     ]
    },
    {
@@ -2218,17 +2232,19 @@
    "2020-06-q20",
    "2021-11-q22",
    "2022-06-q25",
-   "2023-11-q12"
+   "2023-11-q12",
+   "2026-11-q24"
   ],
-  "times_asked": 5,
+  "times_asked": 6,
   "exams": [
    "2017-11",
    "2020-06",
    "2021-11",
    "2022-06",
-   "2023-11"
+   "2023-11",
+   "2026-11"
   ],
-  "last_asked": "2023-11",
+  "last_asked": "2026-11",
   "frequent": true,
   "canonical_question_da": "Hvilket område mistede Danmark i 1864?",
   "canonical_question_en": "Which area did Denmark lose in 1864?",
@@ -2260,7 +2276,8 @@
     "answer_da": "Slesvig",
     "answer_en": "Slesvig (Schleswig)",
     "question_ids": [
-     "2021-11-q22"
+     "2021-11-q22",
+     "2026-11-q24"
     ]
    },
    {
@@ -3057,16 +3074,18 @@
    "2022-11-q2",
    "2023-11-q25",
    "2025-05-q14",
-   "2025-11-q14"
+   "2025-11-q14",
+   "2026-11-q10"
   ],
-  "times_asked": 4,
+  "times_asked": 5,
   "exams": [
    "2022-11",
    "2023-11",
    "2025-05",
-   "2025-11"
+   "2025-11",
+   "2026-11"
   ],
-  "last_asked": "2025-11",
+  "last_asked": "2026-11",
   "frequent": true,
   "canonical_question_da": "Hvilken daginstitution går børn normalt i, når de er fire år?",
   "canonical_question_en": "Which day-care institution do children normally attend when they are four?",
@@ -3107,6 +3126,15 @@
     "answer_en": "Nursery (vuggestue)",
     "question_ids": [
      "2025-11-q14"
+    ]
+   },
+   {
+    "question_da": "Hvilken type institution går børn normalt i, når de er fire år?",
+    "question_en": "What type of institution do children normally attend when they are four years old?",
+    "answer_da": "Børnehave",
+    "answer_en": "Kindergarten (børnehave)",
+    "question_ids": [
+     "2026-11-q10"
     ]
    }
   ],
@@ -3477,16 +3505,18 @@
    "2017-11-q2",
    "2019-06-q10",
    "2023-05-q18",
-   "2024-11-q18"
+   "2024-11-q18",
+   "2026-11-q9"
   ],
-  "times_asked": 4,
+  "times_asked": 5,
   "exams": [
    "2017-11",
    "2019-06",
    "2023-05",
-   "2024-11"
+   "2024-11",
+   "2026-11"
   ],
-  "last_asked": "2024-11",
+  "last_asked": "2026-11",
   "frequent": true,
   "canonical_question_da": "Hvad er normalt ikke gratis for voksne i Danmark?",
   "canonical_question_en": "What is normally NOT free for adults in Denmark?",
@@ -3518,7 +3548,8 @@
     "answer_da": "Ja",
     "answer_en": "Yes",
     "question_ids": [
-     "2024-11-q18"
+     "2024-11-q18",
+     "2026-11-q9"
     ]
    }
   ],
@@ -3601,16 +3632,18 @@
    "2017-06-q16",
    "2020-06-q9",
    "2021-06-q25",
-   "2023-11-q6"
+   "2023-11-q6",
+   "2026-11-q4"
   ],
-  "times_asked": 4,
+  "times_asked": 5,
   "exams": [
    "2017-06",
    "2020-06",
    "2021-06",
-   "2023-11"
+   "2023-11",
+   "2026-11"
   ],
-  "last_asked": "2023-11",
+  "last_asked": "2026-11",
   "frequent": true,
   "canonical_question_da": "Må en arbejdsgiver fyre en kvinde, fordi hun er gravid?",
   "canonical_question_en": "May an employer fire a woman because she is pregnant?",
@@ -3626,7 +3659,8 @@
      "2017-06-q16",
      "2020-06-q9",
      "2021-06-q25",
-     "2023-11-q6"
+     "2023-11-q6",
+     "2026-11-q4"
     ]
    }
   ],
@@ -4939,16 +4973,18 @@
   "question_ids": [
    "2018-06-q1",
    "2021-11-q12",
-   "2024-11-q25"
+   "2024-11-q25",
+   "2026-11-q18"
   ],
-  "times_asked": 3,
+  "times_asked": 4,
   "exams": [
    "2018-06",
    "2021-11",
-   "2024-11"
+   "2024-11",
+   "2026-11"
   ],
-  "last_asked": "2024-11",
-  "frequent": false,
+  "last_asked": "2026-11",
+  "frequent": true,
   "canonical_question_da": "Hvor tit er der valg til kommunalbestyrelser og regionsråd?",
   "canonical_question_en": "How often are there elections to municipal and regional councils?",
   "answer_da": "Hvert 4. år",
@@ -4961,7 +4997,8 @@
     "answer_en": "Every four years",
     "question_ids": [
      "2018-06-q1",
-     "2024-11-q25"
+     "2024-11-q25",
+     "2026-11-q18"
     ]
    },
    {
@@ -5000,16 +5037,18 @@
   "question_ids": [
    "2017-11-q7",
    "2020-06-q15",
-   "2024-11-q19"
+   "2024-11-q19",
+   "2026-11-q1"
   ],
-  "times_asked": 3,
+  "times_asked": 4,
   "exams": [
    "2017-11",
    "2020-06",
-   "2024-11"
+   "2024-11",
+   "2026-11"
   ],
-  "last_asked": "2024-11",
-  "frequent": false,
+  "last_asked": "2026-11",
+  "frequent": true,
   "canonical_question_da": "Hvem har den lovgivende magt?",
   "canonical_question_en": "Who holds the legislative power?",
   "answer_da": "Regeringen og Folketinget",
@@ -5031,7 +5070,8 @@
     "answer_da": "Regeringen og Folketinget",
     "answer_en": "The government and the Folketing",
     "question_ids": [
-     "2024-11-q19"
+     "2024-11-q19",
+     "2026-11-q1"
     ]
    }
   ],
@@ -6187,18 +6227,20 @@
   "topic_ids": [
    "velfaerd"
   ],
-  "fact_da": "Moms er en afgift på blandt andet varer, man køber i butikkerne.",
-  "fact_en": "Moms (VAT) is a tax on, among other things, goods you buy in shops.",
+  "fact_da": "Moms er en afgift på blandt andet varer, man køber i butikkerne. Momsen er 25 %.",
+  "fact_en": "Moms (VAT) is a tax on, among other things, goods you buy in shops. The rate is 25%.",
   "question_ids": [
    "2024-11-q21",
-   "2025-11-q13"
+   "2025-11-q13",
+   "2026-11-q23"
   ],
-  "times_asked": 2,
+  "times_asked": 3,
   "exams": [
    "2024-11",
-   "2025-11"
+   "2025-11",
+   "2026-11"
   ],
-  "last_asked": "2025-11",
+  "last_asked": "2026-11",
   "frequent": false,
   "canonical_question_da": "Hvad er moms?",
   "canonical_question_en": "What is moms?",
@@ -6214,10 +6256,19 @@
      "2024-11-q21",
      "2025-11-q13"
     ]
+   },
+   {
+    "question_da": "Hvor meget betaler man normalt i moms af de varer, man køber i butikkerne?",
+    "question_en": "How much VAT (moms) do you normally pay on the goods you buy in shops?",
+    "answer_da": "25 procent",
+    "answer_en": "25 per cent",
+    "question_ids": [
+     "2026-11-q23"
+    ]
    }
   ],
-  "trap_note_da": "Skat af indkomst er IKKE moms. Moms er 25 % i Danmark.",
-  "trap_note_en": "Tax on income is NOT moms. Moms is 25% in Denmark.",
+  "trap_note_da": "Skat af indkomst er IKKE moms. Moms er 25 % i Danmark (ikke 5 eller 15 %).",
+  "trap_note_en": "Tax on income is NOT moms. Moms is 25% in Denmark (not 5 or 15%).",
   "current_note_da": "",
   "current_note_en": "",
   "book": [
@@ -6391,14 +6442,16 @@
   "fact_en": "The number of farmers has fallen a lot since 1960.",
   "question_ids": [
    "2023-05-q16",
-   "2025-05-q10"
+   "2025-05-q10",
+   "2026-11-q6"
   ],
-  "times_asked": 2,
+  "times_asked": 3,
   "exams": [
    "2023-05",
-   "2025-05"
+   "2025-05",
+   "2026-11"
   ],
-  "last_asked": "2025-05",
+  "last_asked": "2026-11",
   "frequent": false,
   "canonical_question_da": "Hvordan har antallet af landmænd udviklet sig siden 1960?",
   "canonical_question_en": "How has the number of farmers changed since 1960?",
@@ -6413,6 +6466,15 @@
     "question_ids": [
      "2023-05-q16",
      "2025-05-q10"
+    ]
+   },
+   {
+    "question_da": "Er der kommet flere eller færre landmænd i Danmark siden 1960?",
+    "question_en": "Are there more or fewer farmers in Denmark since 1960?",
+    "answer_da": "Der er kommet færre",
+    "answer_en": "There are fewer",
+    "question_ids": [
+     "2026-11-q6"
     ]
    }
   ],
@@ -6501,19 +6563,21 @@
   "fact_en": "From December 2022 to June 2026 the government was S + V + M (the SVM government). Since 3 June 2026 the government has been S + SF + M + the Social Liberals (Mette Frederiksen III).",
   "question_ids": [
    "2024-11-q8",
-   "2025-05-q18"
+   "2025-05-q18",
+   "2026-11-q8"
   ],
-  "times_asked": 2,
+  "times_asked": 3,
   "exams": [
    "2024-11",
-   "2025-05"
+   "2025-05",
+   "2026-11"
   ],
-  "last_asked": "2025-05",
+  "last_asked": "2026-11",
   "frequent": false,
-  "canonical_question_da": "Hvilket parti har været med i regeringen siden 2022?",
-  "canonical_question_en": "Which party has been in the government since 2022?",
-  "answer_da": "Socialdemokratiet (og Moderaterne). Venstre og Konservative er ikke med.",
-  "answer_en": "The Social Democrats (and the Moderates). Venstre and the Conservatives are not in it.",
+  "canonical_question_da": "Hvilke partier er med i den nuværende regering?",
+  "canonical_question_en": "Which parties are in the current government?",
+  "answer_da": "Socialdemokratiet, SF, Moderaterne og Radikale Venstre (siden 3. juni 2026). Venstre, Konservative og Dansk Folkeparti er ikke med.",
+  "answer_en": "The Social Democrats, SF, the Moderates and the Social Liberals (since 3 June 2026). Venstre, the Conservatives and the Danish People's Party are not in it.",
   "variants": [
    {
     "question_da": "Hvilket af følgende partier har været med i regeringen siden 2022?",
@@ -6532,10 +6596,19 @@
     "question_ids": [
      "2025-05-q18"
     ]
+   },
+   {
+    "question_da": "Hvilket parti er en del af Danmarks nuværende regering?",
+    "question_en": "Which party is part of Denmark's current government?",
+    "answer_da": "SF",
+    "answer_en": "SF (the Socialist People's Party)",
+    "question_ids": [
+     "2026-11-q8"
+    ]
    }
   ],
-  "trap_note_da": "Regeringen er Socialdemokratiet, SF, Moderaterne og Radikale Venstre. Venstre, Konservative og Dansk Folkeparti er IKKE med.",
-  "trap_note_en": "The government is the Social Democrats, SF, the Moderates and the Social Liberals. Venstre, the Conservatives and the Danish People's Party are NOT in it.",
+  "trap_note_da": "Regeringen er Socialdemokratiet, SF, Moderaterne og Radikale Venstre. Venstre, Konservative og Dansk Folkeparti er IKKE med. Spørgsmål med 'siden 2022' kan stadig have Socialdemokratiet (eller Moderaterne) som svar; SF og Radikale er først med siden juni 2026.",
+  "trap_note_en": "The government is the Social Democrats, SF, the Moderates and the Social Liberals. Venstre, the Conservatives and the Danish People's Party are NOT in it. Questions saying 'since 2022' can still have the Social Democrats (or the Moderates) as the answer; SF and the Social Liberals have only been in since June 2026.",
   "book": [
    {
     "page": 75,
@@ -6547,7 +6620,9 @@
    }
   ],
   "change_note_da": "Ændret: På prøven i november 2024 var svaret Venstre (SVM-regeringen 2022-2026). Ifølge læremateriale 2026 består regeringen nu af Socialdemokratiet, SF, Moderaterne og Radikale Venstre – Venstre er ikke længere med.",
-  "change_note_en": "Changed: in the November 2024 exam the answer was Venstre (the SVM government 2022–2026). According to the 2026 book the government now consists of the Social Democrats, SF, the Moderates and the Social Liberals – Venstre is no longer in it."
+  "change_note_en": "Changed: in the November 2024 exam the answer was Venstre (the SVM government 2022–2026). According to the 2026 book the government now consists of the Social Democrats, SF, the Moderates and the Social Liberals – Venstre is no longer in it.",
+  "current_note_da": "Regeringen skiftede 3. juni 2026: SVM-regeringen (S, V, M) blev afløst af S, SF, M og Radikale Venstre. Venstre er ikke længere med.",
+  "current_note_en": "The government changed on 3 June 2026: the SVM government (S, V, M) was replaced by S, SF, M and the Social Liberals. Venstre is no longer in it."
  },
  {
   "id": "dem-stoerste-parti-2022",
@@ -6774,14 +6849,16 @@
   "fact_en": "Søren Kierkegaard (1813–1855) was a philosopher.",
   "question_ids": [
    "2022-11-q23",
-   "2025-05-q23"
+   "2025-05-q23",
+   "2026-11-q13"
   ],
-  "times_asked": 2,
+  "times_asked": 3,
   "exams": [
    "2022-11",
-   "2025-05"
+   "2025-05",
+   "2026-11"
   ],
-  "last_asked": "2025-05",
+  "last_asked": "2026-11",
   "frequent": false,
   "canonical_question_da": "Hvad er Søren Kierkegaard særligt kendt for?",
   "canonical_question_en": "What is Søren Kierkegaard especially known for?",
@@ -6803,7 +6880,8 @@
     "answer_da": "Han var filosof",
     "answer_en": "He was a philosopher",
     "question_ids": [
-     "2025-05-q23"
+     "2025-05-q23",
+     "2026-11-q13"
     ]
    }
   ],
@@ -7988,13 +8066,15 @@
   "fact_da": "Medlemmerne af Europa-Parlamentet vælges af befolkningerne i EU-landene.",
   "fact_en": "The members of the European Parliament are elected by the populations of the EU countries.",
   "question_ids": [
-   "2026-06-q14"
+   "2026-06-q14",
+   "2026-11-q16"
   ],
-  "times_asked": 1,
+  "times_asked": 2,
   "exams": [
-   "2026-06"
+   "2026-06",
+   "2026-11"
   ],
-  "last_asked": "2026-06",
+  "last_asked": "2026-11",
   "frequent": false,
   "canonical_question_da": "Hvem er medlemmerne af Europa-Parlamentet valgt af?",
   "canonical_question_en": "Who elects the members of the European Parliament?",
@@ -8008,6 +8088,15 @@
     "answer_en": "The populations of the EU countries",
     "question_ids": [
      "2026-06-q14"
+    ]
+   },
+   {
+    "question_da": "Er Europa-Parlamentets medlemmer direkte valgt af befolkningerne i EU’s medlemslande?",
+    "question_en": "Are the members of the European Parliament directly elected by the populations of the EU's member countries?",
+    "answer_da": "Ja",
+    "answer_en": "Yes",
+    "question_ids": [
+     "2026-11-q16"
     ]
    }
   ],
@@ -8666,13 +8755,15 @@
   "fact_da": "Rødstrømpebevægelsen var en del af kvindebevægelsen i 1970'erne.",
   "fact_en": "The Redstocking movement was part of the women's movement in the 1970s.",
   "question_ids": [
-   "2024-11-q5"
+   "2024-11-q5",
+   "2026-11-q19"
   ],
-  "times_asked": 1,
+  "times_asked": 2,
   "exams": [
-   "2024-11"
+   "2024-11",
+   "2026-11"
   ],
-  "last_asked": "2024-11",
+  "last_asked": "2026-11",
   "frequent": false,
   "canonical_question_da": "Hvad var rødstrømpe-bevægelsen en del af?",
   "canonical_question_en": "What was the Redstocking movement part of?",
@@ -8685,7 +8776,8 @@
     "answer_da": "Kvindebevægelsen i 1970'erne",
     "answer_en": "The women's movement in the 1970s",
     "question_ids": [
-     "2024-11-q5"
+     "2024-11-q5",
+     "2026-11-q19"
     ]
    }
   ],
@@ -8799,13 +8891,15 @@
   "fact_da": "1960'erne var en tid med høj økonomisk vækst i Danmark.",
   "fact_en": "The 1960s were a time of high economic growth in Denmark.",
   "question_ids": [
-   "2024-05-q7"
+   "2024-05-q7",
+   "2026-11-q22"
   ],
-  "times_asked": 1,
+  "times_asked": 2,
   "exams": [
-   "2024-05"
+   "2024-05",
+   "2026-11"
   ],
-  "last_asked": "2024-05",
+  "last_asked": "2026-11",
   "frequent": false,
   "canonical_question_da": "Hvad kendetegnede blandt andet 1960'erne?",
   "canonical_question_en": "What characterised the 1960s, among other things?",
@@ -8818,7 +8912,8 @@
     "answer_da": "Danmark havde høj økonomisk vækst",
     "answer_en": "Denmark had high economic growth",
     "question_ids": [
-     "2024-05-q7"
+     "2024-05-q7",
+     "2026-11-q22"
     ]
    }
   ],
@@ -8842,13 +8937,15 @@
   "fact_da": "Socialdemokratiet sad i regering flest år mellem 1929 og 1982.",
   "fact_en": "The Social Democrats were in government for the most years between 1929 and 1982.",
   "question_ids": [
-   "2024-05-q9"
+   "2024-05-q9",
+   "2026-11-q7"
   ],
-  "times_asked": 1,
+  "times_asked": 2,
   "exams": [
-   "2024-05"
+   "2024-05",
+   "2026-11"
   ],
-  "last_asked": "2024-05",
+  "last_asked": "2026-11",
   "frequent": false,
   "canonical_question_da": "Hvilket parti sad i regering flest år mellem 1929 og 1982?",
   "canonical_question_en": "Which party was in government the most years between 1929 and 1982?",
@@ -8861,7 +8958,8 @@
     "answer_da": "Socialdemokratiet",
     "answer_en": "The Social Democrats (Socialdemokratiet)",
     "question_ids": [
-     "2024-05-q9"
+     "2024-05-q9",
+     "2026-11-q7"
     ]
    }
   ],
@@ -8932,13 +9030,15 @@
   "fact_da": "Lillebæltsbroen forbinder Fyn og Jylland.",
   "fact_en": "The Little Belt Bridge connects Funen and Jutland.",
   "question_ids": [
-   "2023-11-q5"
+   "2023-11-q5",
+   "2026-11-q25"
   ],
-  "times_asked": 1,
+  "times_asked": 2,
   "exams": [
-   "2023-11"
+   "2023-11",
+   "2026-11"
   ],
-  "last_asked": "2023-11",
+  "last_asked": "2026-11",
   "frequent": false,
   "canonical_question_da": "Hvilke landsdele forbinder Lillebæltsbroen?",
   "canonical_question_en": "Which parts of the country does the Little Belt Bridge connect?",
@@ -8952,6 +9052,15 @@
     "answer_en": "Funen and Jutland",
     "question_ids": [
      "2023-11-q5"
+    ]
+   },
+   {
+    "question_da": "Hvilke landsdele forbinder Lillebæltsbroerne?",
+    "question_en": "Which parts of the country do the Little Belt bridges (Lillebæltsbroerne) connect?",
+    "answer_da": "Fyn og Jylland",
+    "answer_en": "Funen and Jutland",
+    "question_ids": [
+     "2026-11-q25"
     ]
    }
   ],
@@ -9652,13 +9761,15 @@
   "fact_da": "Statsministeren bestemmer, hvornår der skal være folketingsvalg (udskriver valg).",
   "fact_en": "The prime minister decides when a general election is held (calls the election).",
   "question_ids": [
-   "2017-11-q22"
+   "2017-11-q22",
+   "2026-11-q3"
   ],
-  "times_asked": 1,
+  "times_asked": 2,
   "exams": [
-   "2017-11"
+   "2017-11",
+   "2026-11"
   ],
-  "last_asked": "2017-11",
+  "last_asked": "2026-11",
   "frequent": false,
   "canonical_question_da": "Hvem bestemmer, hvornår der skal udskrives valg til Folketinget?",
   "canonical_question_en": "Who decides when a general election is called?",
@@ -9673,10 +9784,19 @@
     "question_ids": [
      "2017-11-q22"
     ]
+   },
+   {
+    "question_da": "Må statsministeren udskrive folketingsvalg, selvom der kun er gået to år siden det sidste valg?",
+    "question_en": "May the prime minister call a general election even though only two years have passed since the last election?",
+    "answer_da": "Ja",
+    "answer_en": "Yes",
+    "question_ids": [
+     "2026-11-q3"
+    ]
    }
   ],
-  "trap_note_da": "Ikke Folketingets formand. Valget skal dog holdes mindst hvert 4. år.",
-  "trap_note_en": "Not the Speaker of the Folketing. But the election must be held at least every 4 years.",
+  "trap_note_da": "Ikke Folketingets formand. Valget skal dog holdes mindst hvert 4. år, men statsministeren må udskrive valg tidligere, fx kun to år efter det forrige.",
+  "trap_note_en": "Not the Speaker of the Folketing. The election must be held at least every 4 years, but the prime minister may call it earlier, e.g. only two years after the previous one.",
   "current_note_da": "",
   "current_note_en": "",
   "book": [
@@ -9916,6 +10036,313 @@
    {
     "page": 65,
     "lines": "23-26"
+   }
+  ]
+ },
+ {
+  "id": "arb-loen-folketinget",
+  "topic_id": "arbejdsmarked",
+  "topic_ids": [
+   "arbejdsmarked"
+  ],
+  "fact_da": "Folketinget bestemmer normalt ikke, hvad man får i løn. Løn og arbejdstid aftales i de kollektive overenskomster (der er ingen lovbestemt mindsteløn).",
+  "fact_en": "The Folketing does not normally decide what you are paid. Pay and working hours are agreed in the collective agreements (there is no statutory minimum wage).",
+  "question_ids": [
+   "2026-11-q5"
+  ],
+  "times_asked": 1,
+  "exams": [
+   "2026-11"
+  ],
+  "last_asked": "2026-11",
+  "frequent": false,
+  "canonical_question_da": "Bestemmer Folketinget normalt, hvad man får i løn i Danmark?",
+  "canonical_question_en": "Does the Folketing normally decide what you are paid in Denmark?",
+  "answer_da": "Nej",
+  "answer_en": "No",
+  "variants": [
+   {
+    "question_da": "Bestemmer Folketinget normalt, hvad man får i løn i Danmark?",
+    "question_en": "Does the Folketing (parliament) normally decide what you are paid in Denmark?",
+    "answer_da": "Nej",
+    "answer_en": "No",
+    "question_ids": [
+     "2026-11-q5"
+    ]
+   }
+  ],
+  "trap_note_da": "Lønnen aftales mellem fagforeninger og arbejdsgivere i kollektive overenskomster – ikke af Folketinget.",
+  "trap_note_en": "Pay is agreed between trade unions and employers in collective agreements – not by the Folketing.",
+  "current_note_da": "",
+  "current_note_en": "",
+  "book": [
+   {
+    "page": 23,
+    "lines": "40-44"
+   },
+   {
+    "page": 23,
+    "lines": "49-51"
+   }
+  ]
+ },
+ {
+  "id": "udd-stx-3-aar",
+  "topic_id": "uddannelse",
+  "topic_ids": [
+   "uddannelse"
+  ],
+  "fact_da": "Uddannelsen til almen studentereksamen (stx) varer tre år (ligesom hhx og htx; hf varer to år).",
+  "fact_en": "The general upper secondary programme (stx) takes three years (like hhx and htx; hf takes two years).",
+  "question_ids": [
+   "2026-11-q11"
+  ],
+  "times_asked": 1,
+  "exams": [
+   "2026-11"
+  ],
+  "last_asked": "2026-11",
+  "frequent": false,
+  "canonical_question_da": "Hvor mange år varer uddannelsen til almen studentereksamen (stx)?",
+  "canonical_question_en": "How many years does the stx programme take?",
+  "answer_da": "Tre år",
+  "answer_en": "Three years",
+  "variants": [
+   {
+    "question_da": "Hvor mange år går elever normalt i gymnasiet for at tage en almen studentereksamen (stx)?",
+    "question_en": "How many years do pupils normally spend at gymnasium to take a general upper secondary school leaving exam (stx)?",
+    "answer_da": "Tre år",
+    "answer_en": "Three years",
+    "question_ids": [
+     "2026-11-q11"
+    ]
+   }
+  ],
+  "trap_note_da": "Stx, hhx og htx = 3 år. Kun hf er kortere (2 år).",
+  "trap_note_en": "Stx, hhx and htx = 3 years. Only hf is shorter (2 years).",
+  "current_note_da": "",
+  "current_note_en": "",
+  "book": [
+   {
+    "page": 13,
+    "lines": "6"
+   }
+  ]
+ },
+ {
+  "id": "vel-bibliotek-online",
+  "topic_id": "foreningsliv",
+  "topic_ids": [
+   "foreningsliv",
+   "velfaerd"
+  ],
+  "fact_da": "Bibliotekernes online-tjenester (fx eReolen) er gratis: man kan låne e-bøger og lydbøger uden at betale.",
+  "fact_en": "The libraries' online services (e.g. eReolen) are free: you can borrow e-books and audiobooks without paying.",
+  "question_ids": [
+   "2026-11-q12"
+  ],
+  "times_asked": 1,
+  "exams": [
+   "2026-11"
+  ],
+  "last_asked": "2026-11",
+  "frequent": false,
+  "canonical_question_da": "Skal man betale for at låne e-bøger og lydbøger online på de kommunale biblioteker?",
+  "canonical_question_en": "Do you have to pay to borrow e-books and audiobooks online from the municipal libraries?",
+  "answer_da": "Nej – det er gratis",
+  "answer_en": "No – it is free",
+  "variants": [
+   {
+    "question_da": "Skal man betale for at låne e-bøger og lydbøger online på de kommunale biblioteker?",
+    "question_en": "Do you have to pay to borrow e-books and audiobooks online from the municipal libraries?",
+    "answer_da": "Nej – det er gratis",
+    "answer_en": "No – it is free",
+    "question_ids": [
+     "2026-11-q12"
+    ]
+   }
+  ],
+  "trap_note_da": "Spørgsmålet er vendt om: 'Skal man betale?' = Nej. Samme fakta som 'Er det gratis at låne bøger?' = Ja.",
+  "trap_note_en": "The question is reversed: 'Do you have to pay?' = No. Same idea as 'Is it free to borrow books?' = Yes.",
+  "current_note_da": "",
+  "current_note_en": "",
+  "book": [
+   {
+    "page": 51,
+    "lines": "27-30"
+   }
+  ]
+ },
+ {
+  "id": "kul-ditlevsen",
+  "topic_id": "kultur",
+  "topic_ids": [
+   "kultur"
+  ],
+  "fact_da": "Tove Ditlevsen (1917-76) skrev romanen Barndommens Gade (1943).",
+  "fact_en": "Tove Ditlevsen (1917–76) wrote the novel Barndommens Gade (The Street of Childhood, 1943).",
+  "question_ids": [
+   "2026-11-q14"
+  ],
+  "times_asked": 1,
+  "exams": [
+   "2026-11"
+  ],
+  "last_asked": "2026-11",
+  "frequent": false,
+  "canonical_question_da": "Hvilken roman er skrevet af Tove Ditlevsen (1917-76)?",
+  "canonical_question_en": "Which novel was written by Tove Ditlevsen (1917–76)?",
+  "answer_da": "Barndommens Gade",
+  "answer_en": "Barndommens Gade (The Street of Childhood)",
+  "variants": [
+   {
+    "question_da": "Hvilken roman er skrevet af Tove Ditlevsen (1917-76)?",
+    "question_en": "Which novel was written by Tove Ditlevsen (1917-76)?",
+    "answer_da": "Barndommens Gade",
+    "answer_en": "Barndommens Gade (The Street of Childhood)",
+    "question_ids": [
+     "2026-11-q14"
+    ]
+   }
+  ],
+  "trap_note_da": "Den Afrikanske Farm er Karen Blixens bog (Out of Africa), ikke Ditlevsens.",
+  "trap_note_en": "Den Afrikanske Farm (Out of Africa) is Karen Blixen's book, not Ditlevsen's.",
+  "current_note_da": "",
+  "current_note_en": "",
+  "book": [
+   {
+    "page": 124,
+    "lines": "35-40"
+   }
+  ]
+ },
+ {
+  "id": "his-kold-krig-usa",
+  "topic_id": "historie-efter-1945",
+  "topic_ids": [
+   "historie-efter-1945",
+   "forsvar"
+  ],
+  "fact_da": "Under Den Kolde Krig var Danmark allieret med USA og Vesten: ved at blive medlem af NATO i 1949 valgte Danmark side mod Sovjetunionen.",
+  "fact_en": "During the Cold War Denmark was allied with the USA and the West: by joining NATO in 1949 Denmark took sides against the Soviet Union.",
+  "question_ids": [
+   "2026-11-q15"
+  ],
+  "times_asked": 1,
+  "exams": [
+   "2026-11"
+  ],
+  "last_asked": "2026-11",
+  "frequent": false,
+  "canonical_question_da": "Var Danmark allieret med USA under Den Kolde Krig?",
+  "canonical_question_en": "Was Denmark allied with the USA during the Cold War?",
+  "answer_da": "Ja",
+  "answer_en": "Yes",
+  "variants": [
+   {
+    "question_da": "Var Danmark allieret med USA under Den Kolde Krig (cirka 1945-90)?",
+    "question_en": "Was Denmark allied with the USA during the Cold War (about 1945-90)?",
+    "answer_da": "Ja",
+    "answer_en": "Yes",
+    "question_ids": [
+     "2026-11-q15"
+    ]
+   }
+  ],
+  "trap_note_da": "Danmark var med i NATO sammen med USA (Vesten), ikke i Warszawa-pagten med Sovjetunionen.",
+  "trap_note_en": "Denmark was in NATO together with the USA (the West), not in the Warsaw Pact with the Soviet Union.",
+  "current_note_da": "",
+  "current_note_en": "",
+  "book": [
+   {
+    "page": 116,
+    "lines": "17-23"
+   }
+  ]
+ },
+ {
+  "id": "vel-folkepension-67",
+  "topic_id": "velfaerd",
+  "topic_ids": [
+   "velfaerd"
+  ],
+  "fact_da": "I 2026 kan man få folkepension fra 67 år. Aldersgrænsen hæves gradvist, i takt med at befolkningen lever længere.",
+  "fact_en": "In 2026 you can receive the state pension (folkepension) from age 67. The age limit is raised gradually as the population lives longer.",
+  "question_ids": [
+   "2026-11-q20"
+  ],
+  "times_asked": 1,
+  "exams": [
+   "2026-11"
+  ],
+  "last_asked": "2026-11",
+  "frequent": false,
+  "canonical_question_da": "Hvor gammel skal man mindst være for at få folkepension?",
+  "canonical_question_en": "How old must you be at minimum to receive the state pension (folkepension)?",
+  "answer_da": "67 år",
+  "answer_en": "67 years",
+  "variants": [
+   {
+    "question_da": "Hvor gammel skal man mindst være for at få folkepension?",
+    "question_en": "How old must you be at minimum to receive the state pension (folkepension)?",
+    "answer_da": "67 år",
+    "answer_en": "67 years",
+    "question_ids": [
+     "2026-11-q20"
+    ]
+   }
+  ],
+  "trap_note_da": "Ikke 59 eller 63 år. Aldersgrænsen stiger over tid.",
+  "trap_note_en": "Not 59 or 63. The age limit rises over time.",
+  "current_note_da": "Per 2026 er folkepensionsalderen 67 år, men den hæves gradvist.",
+  "current_note_en": "As of 2026 the state pension age is 67, but it is being raised gradually.",
+  "book": [
+   {
+    "page": 37,
+    "lines": "30-34"
+   }
+  ]
+ },
+ {
+  "id": "tra-folkekirke-luthersk",
+  "topic_id": "religion",
+  "topic_ids": [
+   "religion"
+  ],
+  "fact_da": "Folkekirken er den evangelisk-lutherske kirke og er protestantisk. Den brød med den katolske kirke ved reformationen i 1536, så den er ikke en del af den katolske kirke.",
+  "fact_en": "The folkekirke (Church of Denmark) is the Evangelical-Lutheran church and is Protestant. It broke with the Catholic Church at the Reformation in 1536, so it is not part of the Catholic Church.",
+  "question_ids": [
+   "2026-11-q21"
+  ],
+  "times_asked": 1,
+  "exams": [
+   "2026-11"
+  ],
+  "last_asked": "2026-11",
+  "frequent": false,
+  "canonical_question_da": "Er folkekirken en del af den katolske kirke?",
+  "canonical_question_en": "Is the folkekirke part of the Catholic Church?",
+  "answer_da": "Nej",
+  "answer_en": "No",
+  "variants": [
+   {
+    "question_da": "Er folkekirken en del af den katolske kirke?",
+    "question_en": "Is the folkekirke (the Church of Denmark) part of the Catholic Church?",
+    "answer_da": "Nej",
+    "answer_en": "No",
+    "question_ids": [
+     "2026-11-q21"
+    ]
+   }
+  ],
+  "trap_note_da": "Folkekirken er protestantisk (luthersk) og brød med den katolske kirke i 1536.",
+  "trap_note_en": "The folkekirke is Protestant (Lutheran) and broke with the Catholic Church in 1536.",
+  "current_note_da": "",
+  "current_note_en": "",
+  "book": [
+   {
+    "page": 93,
+    "lines": "33-35"
    }
   ]
  }

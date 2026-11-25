@@ -5,7 +5,7 @@
 //  1 26 topics: order 1..26, sheet 1..26, unique ids, ids as in the reorganisation table
 //  2 every cluster: topic_ids is a non-empty list of sheet ids, no repeats, topic_ids[0] === topic_id
 //  3 every sheet's cluster_ids is exactly the clusters whose topic_ids contain it, sorted by times_asked desc
-//  4 sum of cluster_ids over sheets is 210 = 168 clusters + 42 shared placements; 41 clusters are in 2+ sheets
+//  4 sum of cluster_ids over sheets is 219 = 175 clusters + 44 shared placements; 43 clusters are in 2+ sheets
 //  5 every fact group: topic_ids is a non-empty list of sheet ids; each sheet's fact_group_ids matches
 //  6 every book_more key is a cluster, group or sheet id
 //  7 question_count per sheet is the sum of question_ids over its clusters
@@ -67,9 +67,9 @@ D.clusters.forEach(function (c) {
   if (ids.length > 1) multi++;
   placements += ids.length;
 });
-if (D.clusters.length !== 168) fail("expected 168 clusters, found " + D.clusters.length);
-if (multi !== 41) fail("expected 41 clusters in 2+ sheets, found " + multi);
-if (placements !== 210) fail("expected 210 placements, found " + placements);
+if (D.clusters.length !== 175) fail("expected 175 clusters, found " + D.clusters.length);
+if (multi !== 43) fail("expected 43 clusters in 2+ sheets, found " + multi);
+if (placements !== 219) fail("expected 219 placements, found " + placements);
 
 // 3
 var byId = {};
@@ -90,7 +90,7 @@ topics.forEach(function (t) {
   t.cluster_ids.forEach(function (cid) { q += byId[cid].question_ids.length; });
   if (q !== t.question_count) fail("sheet " + t.id + ": question_count " + t.question_count + " != " + q);
 });
-if (total !== 210) fail("sum of sheet cluster_ids is " + total + ", expected 210");
+if (total !== 219) fail("sum of sheet cluster_ids is " + total + ", expected 219");
 
 // 5
 var groupIds = new Set();
